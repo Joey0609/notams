@@ -261,17 +261,37 @@
         "HASH": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "CHINA_MSA_DATA": {
-        "CODE": [],
-        "TIME": [],
-        "PLATID": [],
-        "RAWMESSAGE": [],
-        "ALTITUDE": [],
-        "SOURCE": [],
-        "FIR": [],
-        "GEOMETRY": [],
-        "CLASSIFY": {},
-        "NUM": 0,
-        "HASH": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        "CODE": [
+            "粤航警874/26"
+        ],
+        "TIME": [
+            "29 NOV 16:00 2026 UNTIL 01 DEC 04:00 2026"
+        ],
+        "PLATID": [
+            "MSA:粤航警874/26"
+        ],
+        "RAWMESSAGE": [
+            "火箭发射—粤航警874/26\n发布单位: 江门海事局\n发布时间: 2026-11-29 10:00\n修改时间: 2026-11-29 10:00\n官方原文: https://www.msa.gov.cn/html/cnmsa/hxaq/article/2026/829cf669bd044191a9341260d7571c2e.html\n解析说明: 未识别明确区域边界，未绘制\n\n粤航警874/26，南海，2026年11月30日0000时至12月1日1200时，在以21-08.2N 112-41.2E为圆心，半径2.5千米的圆形海域内和以21-08.2N 112-41.2E为圆心，方位175.2度至211.2度，半径10千米的扇形的海域进行火箭发射。禁止驶入。"
+        ],
+        "ALTITUDE": [
+            "None"
+        ],
+        "SOURCE": [
+            "MSA"
+        ],
+        "FIR": [
+            "UNKNOWN"
+        ],
+        "GEOMETRY": [
+            ""
+        ],
+        "CLASSIFY": {
+            "c323691016": [
+                "粤航警874/26"
+            ]
+        },
+        "NUM": 1,
+        "HASH": "6c6981082f87e740563c36fe00b6510438c4e078103785f828b4690d0fb7bdeb"
     },
     "USCG_NOTMAR_DATA": {
         "CODE": [
@@ -346,7 +366,7 @@
         "NUM": 5,
         "HASH": "3c80b122f0fec4a06d3a19bd5cfb2e47aa6d8646594490519ff36abd4fe1816a"
     },
-    "HASH": "d91eea418ebadbda7197021e9570e05dbea19cb1d4d078d93c34860946bfccaa",
+    "HASH": "aa7d2f3ae5bf5fbaa9f353d171023876adad76fe395d1e72003cb08158e08a57",
     "HASH_NOTAM": "a950684db1bbec15c1c902a5ee224b0b7f24e8c1d0674a2a9387b949b0e9b51b",
     "HASH_FOCUSED": "8bbbd3835e52fc2ba61c9c147ab1a0b1af165f2122e17cb670668ecb1683db1c",
     "FETCH_VALID": true,
@@ -592,14 +612,30 @@
             "ESTABLISHED": true
         },
         "msa": {
-            "CODE": [],
-            "TIME": [],
-            "PLATID": [],
-            "RAWMESSAGE": [],
-            "ALTITUDE": [],
-            "SOURCE": [],
-            "FIR": [],
-            "GEOMETRY": [],
+            "CODE": [
+                "粤航警874/26"
+            ],
+            "TIME": [
+                "29 NOV 16:00 2026 UNTIL 01 DEC 04:00 2026"
+            ],
+            "PLATID": [
+                "MSA:粤航警874/26"
+            ],
+            "RAWMESSAGE": [
+                "火箭发射—粤航警874/26\n发布单位: 江门海事局\n发布时间: 2026-11-29 10:00\n修改时间: 2026-11-29 10:00\n官方原文: https://www.msa.gov.cn/html/cnmsa/hxaq/article/2026/829cf669bd044191a9341260d7571c2e.html\n解析说明: 未识别明确区域边界，未绘制\n\n粤航警874/26，南海，2026年11月30日0000时至12月1日1200时，在以21-08.2N 112-41.2E为圆心，半径2.5千米的圆形海域内和以21-08.2N 112-41.2E为圆心，方位175.2度至211.2度，半径10千米的扇形的海域进行火箭发射。禁止驶入。"
+            ],
+            "ALTITUDE": [
+                "None"
+            ],
+            "SOURCE": [
+                "MSA"
+            ],
+            "FIR": [
+                "UNKNOWN"
+            ],
+            "GEOMETRY": [
+                ""
+            ],
             "FOCUSED_KEYS": [],
             "ESTABLISHED": true
         },
@@ -665,5 +701,5 @@
         }
     },
     "MATCH_AVAILABLE": true,
-    "MSA_CACHE_HASH": "d91eea418ebadbda7197021e9570e05dbea19cb1d4d078d93c34860946bfccaa"
+    "MSA_CACHE_HASH": "aa7d2f3ae5bf5fbaa9f353d171023876adad76fe395d1e72003cb08158e08a57"
 }
