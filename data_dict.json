@@ -174,37 +174,17 @@
         "HASH": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "CHINA_MSA_DATA": {
-        "CODE": [
-            "鲁航警1050/26"
-        ],
-        "TIME": [
-            "02 DEC 09:00 2026 UNTIL 02 DEC 12:20 2026"
-        ],
-        "PLATID": [
-            "MSA:鲁航警1050/26"
-        ],
-        "RAWMESSAGE": [
-            "黄海火箭残骸—鲁航警1050/26\n发布单位: 青岛海事局\n发布时间: 2026-11-30 16:38\n修改时间: 2026-11-30 16:38\n官方原文: https://www.msa.gov.cn/html/cnmsa/hxaq/article/2026/7fa5226a980d4b40a6a6e419106d7f9a.html\n\n鲁航警1050/26，黄海，青岛，12月2日1700时至2020时，预计有火箭残骸落在35-58.38N 122-45.54E、36-18.24N 122-56.10E、36-43.08N 121-44.94E、36-22.86N 121-34.20E四点连线水域，禁止驶入。"
-        ],
-        "ALTITUDE": [
-            "None"
-        ],
-        "SOURCE": [
-            "MSA"
-        ],
-        "FIR": [
-            "UNKNOWN"
-        ],
-        "GEOMETRY": [
-            "PATH|M=N355823E1224532|L=N361814E1225606|L=N364305E1214456|L=N362252E1213412|Z"
-        ],
-        "CLASSIFY": {
-            "c29741763": [
-                "鲁航警1050/26"
-            ]
-        },
-        "NUM": 1,
-        "HASH": "8f0b966e31c38ac7306d2d9cf3a08f8dbd47e4b672b8f1da00192dfe7ac5348b"
+        "CODE": [],
+        "TIME": [],
+        "PLATID": [],
+        "RAWMESSAGE": [],
+        "ALTITUDE": [],
+        "SOURCE": [],
+        "FIR": [],
+        "GEOMETRY": [],
+        "CLASSIFY": {},
+        "NUM": 0,
+        "HASH": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "USCG_NOTMAR_DATA": {
         "CODE": [
@@ -308,7 +288,7 @@
         "NUM": 8,
         "HASH": "2c952aa3f23eb1d4d50c1b7eb2db3bddd43daaa77330fc477c09b46d40ff3c55"
     },
-    "HASH": "4cd8be98b8c93be729996a7c2f3b2540f86daedb6914f95ccda9496620355080",
+    "HASH": "fabbaffb9d015e26ccc3e33eb6648d3a5cbcb92e8950cae0f831319de02a9cf0",
     "HASH_NOTAM": "bfa89b870bf7d893b454c646b06a7ec5b774c26992fdc65d35351042a34aa8bc",
     "HASH_FOCUSED": "ceb788c92c6013c2675115e388737cb916b47b0ecf648be07e879c0b28e19b60",
     "FETCH_VALID": true,
@@ -458,30 +438,14 @@
             "ESTABLISHED": true
         },
         "msa": {
-            "CODE": [
-                "鲁航警1050/26"
-            ],
-            "TIME": [
-                "02 DEC 09:00 2026 UNTIL 02 DEC 12:20 2026"
-            ],
-            "PLATID": [
-                "MSA:鲁航警1050/26"
-            ],
-            "RAWMESSAGE": [
-                "黄海火箭残骸—鲁航警1050/26\n发布单位: 青岛海事局\n发布时间: 2026-11-30 16:38\n修改时间: 2026-11-30 16:38\n官方原文: https://www.msa.gov.cn/html/cnmsa/hxaq/article/2026/7fa5226a980d4b40a6a6e419106d7f9a.html\n\n鲁航警1050/26，黄海，青岛，12月2日1700时至2020时，预计有火箭残骸落在35-58.38N 122-45.54E、36-18.24N 122-56.10E、36-43.08N 121-44.94E、36-22.86N 121-34.20E四点连线水域，禁止驶入。"
-            ],
-            "ALTITUDE": [
-                "None"
-            ],
-            "SOURCE": [
-                "MSA"
-            ],
-            "FIR": [
-                "UNKNOWN"
-            ],
-            "GEOMETRY": [
-                "PATH|M=N355823E1224532|L=N361814E1225606|L=N364305E1214456|L=N362252E1213412|Z"
-            ],
+            "CODE": [],
+            "TIME": [],
+            "PLATID": [],
+            "RAWMESSAGE": [],
+            "ALTITUDE": [],
+            "SOURCE": [],
+            "FIR": [],
+            "GEOMETRY": [],
             "FOCUSED_KEYS": [],
             "ESTABLISHED": true
         },
@@ -571,5 +535,5 @@
         }
     },
     "MATCH_AVAILABLE": true,
-    "MSA_CACHE_HASH": "4cd8be98b8c93be729996a7c2f3b2540f86daedb6914f95ccda9496620355080"
+    "MSA_CACHE_HASH": "fabbaffb9d015e26ccc3e33eb6648d3a5cbcb92e8950cae0f831319de02a9cf0"
 }
