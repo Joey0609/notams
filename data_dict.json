@@ -201,17 +201,37 @@
         "HASH": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "CHINA_MSA_DATA": {
-        "CODE": [],
-        "TIME": [],
-        "PLATID": [],
-        "RAWMESSAGE": [],
-        "ALTITUDE": [],
-        "SOURCE": [],
-        "FIR": [],
-        "GEOMETRY": [],
-        "CLASSIFY": {},
-        "NUM": 0,
-        "HASH": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        "CODE": [
+            "琼航警263/26"
+        ],
+        "TIME": [
+            "10 DEC 07:40 2026 UNTIL 10 DEC 09:40 2026;11 DEC 07:40 2026 UNTIL 11 DEC 09:40 2026"
+        ],
+        "PLATID": [
+            "MSA:琼航警263/26"
+        ],
+        "RAWMESSAGE": [
+            "火箭发射—琼航警263/26\n发布单位: 清澜海事局\n发布时间: 2026-12-05 19:05\n修改时间: 2026-12-05 19:05\n官方原文: https://www.msa.gov.cn/html/cnmsa/hxaq/article/2026/a2ebfbde401f421f8930bd21a45b724e.html\n\n琼航警263/26，南海，自12月10日至12月11日，每日1540时至1740时，在以19-35.85N 110-56.18E为中心，5.4海里为半径的圆形区域内进行火箭发射，禁止驶入。"
+        ],
+        "ALTITUDE": [
+            "None"
+        ],
+        "SOURCE": [
+            "MSA"
+        ],
+        "FIR": [
+            "UNKNOWN"
+        ],
+        "GEOMETRY": [
+            "CIRCLE|C=N193551E1105611|R=5.4NM"
+        ],
+        "CLASSIFY": {
+            "c733278662": [
+                "琼航警263/26"
+            ]
+        },
+        "NUM": 1,
+        "HASH": "8e04719f316df723e569328baf34a195d9f6bd33144a9ff00a0724c3821f6b19"
     },
     "USCG_NOTMAR_DATA": {
         "CODE": [
@@ -355,7 +375,7 @@
         "NUM": 12,
         "HASH": "160dc8ef13ab90b421115354a0974ea4dd26a70598991faaf51b9238c85bf733"
     },
-    "HASH": "8cd43a89953717395d7d43947822a189109112b7cbe897acd4325ca87c3f368a",
+    "HASH": "1d4c3c56cec62ee2eb86650e17fa4aa27573ecda40b22bae4101063d4859d5fe",
     "HASH_NOTAM": "af7d12368e18d734db891fd970edcacab936f517ee1a602e123518c3f3a20bdd",
     "HASH_FOCUSED": "2198c5bd495d489b9c6c57ae51fff4e434e45b44d0de7b29d12633bf7c737cf4",
     "FETCH_VALID": true,
@@ -537,14 +557,30 @@
             "ESTABLISHED": true
         },
         "msa": {
-            "CODE": [],
-            "TIME": [],
-            "PLATID": [],
-            "RAWMESSAGE": [],
-            "ALTITUDE": [],
-            "SOURCE": [],
-            "FIR": [],
-            "GEOMETRY": [],
+            "CODE": [
+                "琼航警263/26"
+            ],
+            "TIME": [
+                "10 DEC 07:40 2026 UNTIL 10 DEC 09:40 2026;11 DEC 07:40 2026 UNTIL 11 DEC 09:40 2026"
+            ],
+            "PLATID": [
+                "MSA:琼航警263/26"
+            ],
+            "RAWMESSAGE": [
+                "火箭发射—琼航警263/26\n发布单位: 清澜海事局\n发布时间: 2026-12-05 19:05\n修改时间: 2026-12-05 19:05\n官方原文: https://www.msa.gov.cn/html/cnmsa/hxaq/article/2026/a2ebfbde401f421f8930bd21a45b724e.html\n\n琼航警263/26，南海，自12月10日至12月11日，每日1540时至1740时，在以19-35.85N 110-56.18E为中心，5.4海里为半径的圆形区域内进行火箭发射，禁止驶入。"
+            ],
+            "ALTITUDE": [
+                "None"
+            ],
+            "SOURCE": [
+                "MSA"
+            ],
+            "FIR": [
+                "UNKNOWN"
+            ],
+            "GEOMETRY": [
+                "CIRCLE|C=N193551E1105611|R=5.4NM"
+            ],
             "FOCUSED_KEYS": [],
             "ESTABLISHED": true
         },
@@ -666,5 +702,5 @@
         }
     },
     "MATCH_AVAILABLE": true,
-    "MSA_CACHE_HASH": "8cd43a89953717395d7d43947822a189109112b7cbe897acd4325ca87c3f368a"
+    "MSA_CACHE_HASH": "1d4c3c56cec62ee2eb86650e17fa4aa27573ecda40b22bae4101063d4859d5fe"
 }
