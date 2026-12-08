@@ -231,36 +231,47 @@
     },
     "CHINA_MSA_DATA": {
         "CODE": [
+            "浙航警1110/26",
             "琼航警263/26"
         ],
         "TIME": [
+            "09 DEC 23:20 2026 UNTIL 10 DEC 00:21 2026",
             "10 DEC 07:40 2026 UNTIL 10 DEC 09:40 2026;11 DEC 07:40 2026 UNTIL 11 DEC 09:40 2026"
         ],
         "PLATID": [
+            "MSA:浙航警1110/26",
             "MSA:琼航警263/26"
         ],
         "RAWMESSAGE": [
+            "火箭残骸掉落—浙航警1110/26\n发布单位: 舟山海事局\n发布时间: 2026-12-08 15:06\n修改时间: 2026-12-08 15:06\n官方原文: https://www.msa.gov.cn/html/cnmsa/hxaq/article/2026/738806f56c33406a99f8109bfd0a6ffa.html\n\n浙航警1110/26，东海，12月10日0720时至0821时在30-34.68N 125-59.82E，30-04.08N 126-51.3E，29-37.32N 126-30.18E，30-07.74N 125-38.82E和30-34.68N 125-59.82E诸点连线范围内水域，有火箭残骸掉落，禁止驶入。",
             "火箭发射—琼航警263/26\n发布单位: 清澜海事局\n发布时间: 2026-12-05 19:05\n修改时间: 2026-12-05 19:05\n官方原文: https://www.msa.gov.cn/html/cnmsa/hxaq/article/2026/a2ebfbde401f421f8930bd21a45b724e.html\n\n琼航警263/26，南海，自12月10日至12月11日，每日1540时至1740时，在以19-35.85N 110-56.18E为中心，5.4海里为半径的圆形区域内进行火箭发射，禁止驶入。"
         ],
         "ALTITUDE": [
+            "None",
             "None"
         ],
         "SOURCE": [
+            "MSA",
             "MSA"
         ],
         "FIR": [
+            "UNKNOWN",
             "UNKNOWN"
         ],
         "GEOMETRY": [
+            "PATH|M=N303441E1255949|L=N300405E1265118|L=N293719E1263011|L=N300744E1253849|Z",
             "CIRCLE|C=N193551E1105611|R=5.4NM"
         ],
         "CLASSIFY": {
+            "c465173247": [
+                "浙航警1110/26"
+            ],
             "c733278662": [
                 "琼航警263/26"
             ]
         },
-        "NUM": 1,
-        "HASH": "8e04719f316df723e569328baf34a195d9f6bd33144a9ff00a0724c3821f6b19"
+        "NUM": 2,
+        "HASH": "340b874ae080ce2e801d72c0f1f8a302be943d1fa5cbeb2f2da98dd3d184ee48"
     },
     "USCG_NOTMAR_DATA": {
         "CODE": [
@@ -413,7 +424,7 @@
         "NUM": 13,
         "HASH": "4807543f85ab6d05a1df3984342438d3daf5952907a27590866007e1c6e0c575"
     },
-    "HASH": "fa2b60bbc597e3e05cd6dcb958449fe5896f9bb5a78fe528aaa93ef699f46c74",
+    "HASH": "fef58e4509f9acbdfdba6743c37b93dcfe35f32412b8af1d710cee630e82b4ec",
     "HASH_NOTAM": "875695c405e4266455340e0dd98b57a2642fdba36018a5329e30db18cc5e6345",
     "HASH_FOCUSED": "4a9f04e7734ab3954f9bae64014c067c01338a3c9c2e5bf1d3c0864caa51cfc7",
     "FETCH_VALID": true,
@@ -640,27 +651,35 @@
         },
         "msa": {
             "CODE": [
+                "浙航警1110/26",
                 "琼航警263/26"
             ],
             "TIME": [
+                "09 DEC 23:20 2026 UNTIL 10 DEC 00:21 2026",
                 "10 DEC 07:40 2026 UNTIL 10 DEC 09:40 2026;11 DEC 07:40 2026 UNTIL 11 DEC 09:40 2026"
             ],
             "PLATID": [
+                "MSA:浙航警1110/26",
                 "MSA:琼航警263/26"
             ],
             "RAWMESSAGE": [
+                "火箭残骸掉落—浙航警1110/26\n发布单位: 舟山海事局\n发布时间: 2026-12-08 15:06\n修改时间: 2026-12-08 15:06\n官方原文: https://www.msa.gov.cn/html/cnmsa/hxaq/article/2026/738806f56c33406a99f8109bfd0a6ffa.html\n\n浙航警1110/26，东海，12月10日0720时至0821时在30-34.68N 125-59.82E，30-04.08N 126-51.3E，29-37.32N 126-30.18E，30-07.74N 125-38.82E和30-34.68N 125-59.82E诸点连线范围内水域，有火箭残骸掉落，禁止驶入。",
                 "火箭发射—琼航警263/26\n发布单位: 清澜海事局\n发布时间: 2026-12-05 19:05\n修改时间: 2026-12-05 19:05\n官方原文: https://www.msa.gov.cn/html/cnmsa/hxaq/article/2026/a2ebfbde401f421f8930bd21a45b724e.html\n\n琼航警263/26，南海，自12月10日至12月11日，每日1540时至1740时，在以19-35.85N 110-56.18E为中心，5.4海里为半径的圆形区域内进行火箭发射，禁止驶入。"
             ],
             "ALTITUDE": [
+                "None",
                 "None"
             ],
             "SOURCE": [
+                "MSA",
                 "MSA"
             ],
             "FIR": [
+                "UNKNOWN",
                 "UNKNOWN"
             ],
             "GEOMETRY": [
+                "PATH|M=N303441E1255949|L=N300405E1265118|L=N293719E1263011|L=N300744E1253849|Z",
                 "CIRCLE|C=N193551E1105611|R=5.4NM"
             ],
             "FOCUSED_KEYS": [],
@@ -792,5 +811,5 @@
         }
     },
     "MATCH_AVAILABLE": true,
-    "MSA_CACHE_HASH": "fa2b60bbc597e3e05cd6dcb958449fe5896f9bb5a78fe528aaa93ef699f46c74"
+    "MSA_CACHE_HASH": "fef58e4509f9acbdfdba6743c37b93dcfe35f32412b8af1d710cee630e82b4ec"
 }
