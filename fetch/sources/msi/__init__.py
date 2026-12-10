@@ -1,3 +1,3 @@
-from .source import MSIDataSource
+from .source import MSIDataSource, NGAMSIDataSource
 
-__all__ = ['MSIDataSource']
+__all__ = ['MSIDataSource', 'NGAMSIDataSource']

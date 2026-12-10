@@ -20,7 +20,7 @@ function appendSection(target, section) {
 }
 
 function normalizeDataPayload(raw) {
-    // 顺序固定为 聚焦段 → 外部段 → MSI 段 → MSA 段 → USCG NOTMAR 段。
+    // 顺序固定为 聚焦段 → 外部段 → MSI 段（兼容旧 CHINA_MSA_DATA） → USCG NOTMAR 段。
     const merged = buildEmptyDataDict();
     appendSection(merged, raw?.FOCUSED_NOTAM_DATA);
     appendSection(merged, raw?.NOTAM_DATA);
@@ -55,12 +55,11 @@ if (!isSitePaused()) {
 let dict = null;
 
 // 每类航警独立控制当前会话的显示，不改变单条航警自己的隐藏状态。
-let notamTypeVisibility = { NOTAM: true, MSI: true, MSA: true, NOTMAR: true };
+let notamTypeVisibility = { NOTAM: true, MSI: true, NOTMAR: true };
 
 function getNotamDisplayType(source) {
     const normalized = String(source || 'NOTAM').trim().toUpperCase();
-    if (normalized.startsWith('MSI')) return 'MSI';
-    if (normalized === 'MSA') return 'MSA';
+    if (normalized.startsWith('MSI') || normalized === 'MSA') return 'MSI';
     if (normalized.startsWith('NOTMAR')) return 'NOTMAR';
     return 'NOTAM';
 }
@@ -107,7 +106,7 @@ function toggleNotamTypeFilter(type) {
 }
 
 function setNotamTypeVisibility(savedVisibility) {
-    ['NOTAM', 'MSI', 'MSA', 'NOTMAR'].forEach(type => {
+    ['NOTAM', 'MSI', 'NOTMAR'].forEach(type => {
         if (typeof savedVisibility[type] === 'boolean') notamTypeVisibility[type] = savedVisibility[type];
     });
     applyNotamTypeFilter();

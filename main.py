@@ -314,9 +314,7 @@ def get_new_notams_for_notification(previous_data, current_data, notified_number
         pid = str(platid)
         if pid in prev_ids:
             continue
-        sources = current_data.get('SOURCE', []) or []
-        is_msa = idx < len(sources) and sources[idx] == 'MSA'
-        if not is_msa and not record_has_lon_in_range(current_data, idx, 70.0, 180.0):
+        if not record_has_lon_in_range(current_data, idx, 70.0, 180.0):
             continue
         code = str(curr_codes[idx]) if idx < len(curr_codes) else ''
         normalized_code = normalize_notam_number(code)
@@ -346,10 +344,6 @@ def get_removed_notams_for_notification(previous_data, current_data, now=None, l
 
     pending = []
     for idx, platid in enumerate(previous_ids):
-        # 用户只要求中国航警的新增推送；撤销/过期不发送中国航警删除通知。
-        sources = previous_data.get('SOURCE', []) or []
-        if idx < len(sources) and sources[idx] == 'MSA':
-            continue
         pid = str(platid)
         if pid in current_ids:
             continue
@@ -451,7 +445,7 @@ def failed_source_types(batches):
     """Map failed adapters to the persisted source section they own."""
     provider_types = {
         'faa': 'NOTAM', 'daip': 'NOTAM', 'dins': 'NOTAM',
-        'msi': 'MSI', 'msa': 'MSA', 'uscg': 'NOTMAR',
+        'msi': 'MSI', 'msi_nga': 'MSI', 'uscg': 'NOTMAR',
     }
     return {
         provider_types.get(str(result.provider or '').lower(), str(result.provider or '').upper())
@@ -533,7 +527,7 @@ def build_source_snapshots(batches, previous_payload, focused_batch, fir_candida
                 ])])
                 data = filter_data_by_source(previous_payload, source_types)
                 section_names = {'NOTAM': 'NOTAM_DATA', 'MSI': 'MSI_DATA',
-                                 'MSA': 'CHINA_MSA_DATA', 'NOTMAR': 'USCG_NOTMAR_DATA'}
+                                 'NOTMAR': 'USCG_NOTMAR_DATA'}
                 established = any(section_names.get(source) in previous_payload for source in source_types)
                 focused = _record_keys(previous_payload.get('FOCUSED_NOTAM_DATA', {})) & _record_keys(data)
             print(f'[来源冻结] {provider}: 沿用旧数据 {len(data.get("CODE", []))} 条')
@@ -578,22 +572,20 @@ def build_section(data, indices, sort_by_code=True):
 
 
 def _segment_record_indices(data, focused_keys):
-    """Return focused NOTAM, remaining NOTAM, MSI, China MSA, NOTMAR positions."""
+    """Return focused NOTAM, remaining NOTAM, MSI, NOTMAR positions."""
     codes = data.get('CODE', []) or []
     sources = data.get('SOURCE', []) or []
-    focused_index, remaining_index, msi_index, msa_index, notmar_index = [], [], [], [], []
+    focused_index, remaining_index, msi_index, notmar_index = [], [], [], []
     for index in range(len(codes)):
         source = str(sources[index] if index < len(sources) else 'NOTAM').upper()
-        if source.startswith('MSI'):
+        if source.startswith('MSI') or source == 'MSA':
             msi_index.append(index)
-        elif source == 'MSA':
-            msa_index.append(index)
         elif source.startswith('NOTMAR'):
             notmar_index.append(index)
         elif source.startswith('NOTAM'):
             key = _record_key(source, codes[index])
             (focused_index if key in focused_keys else remaining_index).append(index)
-    return focused_index, remaining_index, msi_index, msa_index, notmar_index
+    return focused_index, remaining_index, msi_index, notmar_index
 
 
 def build_data_segments(data, focused_keys):
@@ -602,12 +594,11 @@ def build_data_segments(data, focused_keys):
     Every section is sorted by CODE and classified on its own, so the focused and
     the remaining pool never share a classification group.
     """
-    focused_index, remaining_index, msi_index, msa_index, notmar_index = _segment_record_indices(data, focused_keys)
+    focused_index, remaining_index, msi_index, notmar_index = _segment_record_indices(data, focused_keys)
     return (
         build_section(data, focused_index),
         build_section(data, remaining_index),
         build_section(data, msi_index),
-        build_section(data, msa_index),
         build_section(data, notmar_index),
     )
 
@@ -679,8 +670,8 @@ def filter_data_by_source(data, include_sources):
             sections.append(data.get('NOTAM_DATA', {}))
         if 'MSI' in requested:
             sections.append(data.get('MSI_DATA', {}))
-        if 'MSA' in requested:
-            sections.append(data.get('CHINA_MSA_DATA', {}))
+            if 'CHINA_MSA_DATA' in data:
+                sections.append(data.get('CHINA_MSA_DATA', {}))
         if 'NOTMAR' in requested:
             sections.append(data.get('USCG_NOTMAR_DATA', {}))
         merged = _empty_record_data()
@@ -1403,7 +1394,8 @@ def fetch(source_fetcher=None):
         print(f'读取数据源配置失败: {exc}')
         enabled_sources = []
     # 与位置无关的海事源仅抓一次，放在第二批，避免聚焦/全量阶段重复请求。
-    notam_sources = [name for name in enabled_sources if name not in {'msi', 'msa', 'uscg'}]
+    maritime_source_names = {'msi', 'msi_nga', 'uscg'}
+    notam_sources = [name for name in enabled_sources if name not in maritime_source_names]
 
     batches = []
     focused_batch = None
@@ -1419,12 +1411,12 @@ def fetch(source_fetcher=None):
 
     if remaining_stage:
         stage_label = '阶段2' if focus_enabled else '单阶段'
-        print(f'[FOCUSED] {stage_label}: 抓取 {len(remaining_stage)} 个位置（含 MSI / 中国航警 / USCG NOTMAR）')
+        print(f'[FOCUSED] {stage_label}: 抓取 {len(remaining_stage)} 个位置（含 MSI / USCG NOTMAR）')
         remaining_batch = fetch_stage(current_config, remaining_stage)
         batches.append(remaining_batch)
         print(f'[FOCUSED] {stage_label}: 返回 {len(remaining_batch.data.get("CODE", []) or [])} 条记录')
     else:
-        maritime_sources = [name for name in enabled_sources if name in {'msi', 'msa', 'uscg'}]
+        maritime_sources = [name for name in enabled_sources if name in maritime_source_names]
         if maritime_sources:
             # 海事来源与 ICAO 无关：即使所有位置均为聚焦位置，也要抓取一次。
             batches.append(fetch_stage(current_config, focused_stage or all_codes, source_names=maritime_sources))
@@ -1435,17 +1427,16 @@ def fetch(source_fetcher=None):
     dataDict, focused_keys, source_snapshots, failed_providers = build_source_snapshots(
         batches, previous_payload, focused_batch, fir_candidates)
 
-    # 行号空间 = 聚焦段 → 外部段 → MSI 段 → 中国航警段 → USCG NOTMAR 段。
-    focused_data, notam_data, msi_data, msa_data, notmar_data = build_data_segments(dataDict, focused_keys)
+    # 行号空间 = 聚焦段 → 外部段 → MSI 段 → USCG NOTMAR 段。
+    focused_data, notam_data, msi_data, notmar_data = build_data_segments(dataDict, focused_keys)
     # 返回值也使用与磁盘/浏览器一致的顺序，不能只排序磁盘 sections。
     for field in RECORD_FIELDS:
-        dataDict[field] = [value for section in (focused_data, notam_data, msi_data, msa_data, notmar_data) for value in section[field]]
+        dataDict[field] = [value for section in (focused_data, notam_data, msi_data, notmar_data) for value in section[field]]
     dataDict['NUM'] = len(dataDict['CODE'])
     dataDict['CLASSIFY'] = classify_data(dataDict)
     dataDict['HASH'] = compute_data_hash(dataDict)
     dataDict['HASH_NOTAM'] = compute_data_hash(dataDict, include_sources={'NOTAM'})
     dataDict['HASH_MSI'] = compute_data_hash(dataDict, include_sources={'MSI'})
-    dataDict['HASH_MSA'] = compute_data_hash(dataDict, include_sources={'MSA'})
     dataDict['HASH_NOTMAR'] = compute_data_hash(dataDict, include_sources={'NOTMAR'})
     dataDict['HASH_FOCUSED'] = focused_data['HASH']
     dataDict['FOCUS_ENABLED'] = focus_enabled
@@ -1464,7 +1455,6 @@ def fetch(source_fetcher=None):
         'FOCUSED_NOTAM_DATA': focused_data,
         'NOTAM_DATA': notam_data,
         'MSI_DATA': msi_data,
-        'CHINA_MSA_DATA': msa_data,
         'USCG_NOTMAR_DATA': notmar_data,
         'HASH': dataDict['HASH'],
         'HASH_NOTAM': dataDict['HASH_NOTAM'],
@@ -1475,15 +1465,6 @@ def fetch(source_fetcher=None):
         'SOURCE_SNAPSHOTS': source_snapshots,
         'MATCH_AVAILABLE': dataDict['MATCH_AVAILABLE'],
     }
-
-    # 快照保存已授权的缓存检查点；缓存写入失败后，新进程也能识别并补交。
-    from fetch.sources.msa.cache import pending_available
-    cache_checkpoint = previous_payload.get('MSA_CACHE_HASH')
-    if fetch_valid and pending_available() and previous_payload.get('HASH') != dataDict['HASH']:
-        cache_checkpoint = dataDict['HASH']
-    if cache_checkpoint:
-        payload['MSA_CACHE_HASH'] = cache_checkpoint
-        dataDict['MSA_CACHE_HASH'] = cache_checkpoint
 
     if not fetch_valid:
         existing = load_previous_snapshot(SNAPSHOT_PATH)['data']
@@ -1509,9 +1490,9 @@ def run_scan(snapshot_path=SNAPSHOT_PATH, fetcher=None, mail_enabled=None,
     must accept ``(previous_data, current_data, mail_enabled=...)``.
     """
     send_notifications = notification_sender or notify_notam_changes
-    from fetch.sources.msa.cache import reset_pending, commit_pending, needs_retry
-    from fetch.sources.msa.log import log as msa_log
-    reset_pending()
+    from fetch.sources.msi.cache import commit_pending as commit_msi_cache
+    from fetch.sources.msi.cache import reset_pending as reset_msi_cache
+    reset_msi_cache()
     refresh_visits = visits_updater or update_visits
 
     # Maintain the notification list on every scan, including unchanged data.
@@ -1525,24 +1506,14 @@ def run_scan(snapshot_path=SNAPSHOT_PATH, fetcher=None, mail_enabled=None,
     after_hash = dataDict.get("HASH", None)
     fetch_result_valid = is_valid_fetch_result(dataDict)
     trigger = notification_trigger(snapshot, dataDict)
-    current_msa = filter_data_by_source(dataDict, {'MSA'})
-    previous_msa_state = previous_data.get('SOURCE_SNAPSHOTS', {}).get('msa', {})
-    msa_baseline = ('CHINA_MSA_DATA' not in previous_data
-                    or previous_msa_state.get('ESTABLISHED') is False)
-    previous_msa = filter_data_by_source(previous_data, {'MSA'})
-    msa_has_additions = not msa_baseline and bool(get_new_notams_for_notification(previous_msa, current_msa))
-    msa_log('通知判定', f"抓取有效={fetch_result_valid}，旧 MSA {len(previous_msa.get('CODE', []))} 条，当前 {len(current_msa.get('CODE', []))} 条，首次 MSA 基线={msa_baseline}，符合条件的新增={msa_has_additions}，原通知状态={trigger}")
-    if not fetch_result_valid:
-        msa_log('通知判定', '上游抓取不完整，不发送 MSA 通知、不更新 visits 或缓存')
-    elif msa_baseline:
-        msa_log('通知判定', '首次建立 MSA 基线，已有 MSA 航警不作为新增补发；NOTAM 通知按原规则判定')
-    elif not msa_has_additions:
-        msa_log('通知判定', '无符合条件的 MSA 新增；取消、过期、仅正文修改不触发 MSA 通知')
-    if trigger == 'idle' and msa_has_additions:
-        trigger = 'notify'
-        msa_log('通知判定', 'MSA 新增触发邮件/QQ 通知，通知状态 idle → notify')
 
     if fetch_result_valid:
+        try:
+            if commit_msi_cache():
+                print('已更新 MSI 增量缓存')
+        except Exception as exc:
+            print(f'MSI 增量缓存写入失败，保留原缓存并继续: {exc}')
+
         # Persist focused observations before visits/matching/notifications, so
         # failures in those services cannot lose newly observed NOTAM originals.
         focused_num = int(dataDict.get('FOCUSED_NUM', 0) or 0)
@@ -1561,23 +1532,9 @@ def run_scan(snapshot_path=SNAPSHOT_PATH, fetcher=None, mail_enabled=None,
         except Exception as exc:
             print(f'FOCUS NOTAM 归档失败，下轮重试: {exc}')
 
-    msa_log('更新判定', f"全量 HASH {'变化' if before_hash != after_hash else '未变化'}，更新 visits={should_update_visits(before_hash, dataDict)}；缓存沿用该条件，允许失败检查点补交")
-
     if should_update_visits(before_hash, dataDict):
         refresh_visits()
-        try:
-            if commit_pending(expected_hash=dataDict.get('MSA_CACHE_HASH') or after_hash):
-                print('已按 visits 更新条件提交 MSA 增量缓存')
-        except Exception as exc:
-            print(f'MSA 缓存提交失败，继续通知；下轮按快照检查点重试: {exc}')
         print('检测到航警变化，已执行 update_visits')
-    elif fetch_result_valid:
-        checkpoint = dataDict.get('MSA_CACHE_HASH') or previous_data.get('MSA_CACHE_HASH')
-        try:
-            if needs_retry(checkpoint) and commit_pending(expected_hash=checkpoint):
-                print('已补交上轮失败的 MSA 缓存；未重复更新 visits')
-        except Exception as exc:
-            print(f'MSA 缓存补交失败，保留原缓存并继续通知: {exc}')
 
     if not fetch_result_valid:
         print('本次抓取结果为空，视为上游异常，已跳过 visits、历史匹配和通知')
@@ -1609,27 +1566,17 @@ def run_scan(snapshot_path=SNAPSHOT_PATH, fetcher=None, mail_enabled=None,
     if trigger == 'baseline':
         print('未检测到上一轮聚焦快照，已建立聚焦基线并跳过通知')
     elif trigger == 'notify':
-        msa_log('通知分发', '开始生成 NOTAM/MSA 通知数据；具体待发送数量与邮件/QQ 发送结果见后续通知日志')
         previous_notam = snapshot['focus_section'] if dataDict.get('FOCUS_ENABLED') else filter_data_by_source(previous_data, {'NOTAM'})
         notification_notam = current_focused if dataDict.get('FOCUS_ENABLED') else current_notam
-        # 初次启用 MSA 只建立基线；同轮已有 NOTAM 变化仍正常推送。
-        previous_pool = _empty_record_data()
-        current_pool = _empty_record_data()
-        for field in RECORD_FIELDS:
-            previous_pool[field] = list(previous_notam.get(field, [])) + list((current_msa if msa_baseline else previous_msa).get(field, []))
-            current_pool[field] = list(notification_notam.get(field, [])) + list(current_msa.get(field, []))
-        for pool in (previous_pool, current_pool):
-            pool['NUM'] = len(pool['CODE'])
-            pool['CLASSIFY'] = classify_data(pool)
         if send_notifications is notify_notam_changes:
-            # fetch() already flattened the five CODE-sorted page sections.
+            # fetch() already flattened the four CODE-sorted page sections.
             # Index that row space directly; no need to split/sort/classify again.
             index_lookup = record_index_lookup((dataDict,)) if dataDict.get('MATCH_AVAILABLE') else {}
-            send_notifications(previous_pool, current_pool, mail_enabled=mail_enabled, index_lookup=index_lookup)
+            send_notifications(previous_notam, notification_notam, mail_enabled=mail_enabled, index_lookup=index_lookup)
         else:
-            send_notifications(previous_pool, current_pool, mail_enabled=mail_enabled)
+            send_notifications(previous_notam, notification_notam, mail_enabled=mail_enabled)
     elif before_hash != after_hash:
-        print('仅海事更新/非聚焦NOTAM变化，或中国航警首次基线，已跳过通知')
+        print('仅海事更新/非聚焦NOTAM变化，已跳过通知')
     else:
         print('数据未变化，已跳过通知')
     # 最后追加双区域提醒。来源失败时不使用冻结数据触发新的区域提醒。

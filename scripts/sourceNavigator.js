@@ -3,18 +3,19 @@
     const rail = document.getElementById('sourceNavigator');
     const list = document.getElementById('notamList');
     if (!rail || !list) return;
-    const keys = ['NOTAM', 'MSI', 'MSA', 'NOTMAR'];
+    const keys = ['NOTAM', 'MSI', 'NOTMAR'];
     const buttons = Array.from(rail.querySelectorAll('button'));
+    const maxIndex = Math.max(0, keys.length - 1);
     const thumb = rail.querySelector('.source-thumb');
     const reduced = matchMedia('(prefers-reduced-motion: reduce)');
     let position = 0, target = 0, velocity = 0, frame = 0, dragging = false;
     let pointer = null, downX = 0, downPosition = 0, moved = false, lastTime = 0;
     let scrolling = false, scrollFrame = 0, scrollEnd = 0;
-    const clamp = value => Math.max(0, Math.min(3, value));
+    const clamp = value => Math.max(0, Math.min(maxIndex, value));
     const sections = () => keys.map(key => list.querySelector('[data-source-group="' + key + '"]'));
     const offsets = () => sections().map(section => section ? section.getBoundingClientRect().top - list.getBoundingClientRect().top + list.scrollTop - 58 : 0);
     function paint() {
-        const width = (rail.clientWidth - 8) / 4;
+        const width = (rail.clientWidth - 8) / keys.length;
         thumb.style.width = width + 'px';
         thumb.style.transform = 'translateX(' + (position * width) + 'px)';
         buttons.forEach((button, i) => {
@@ -38,7 +39,7 @@
         } else if (!frame) frame = requestAnimationFrame(spring);
     }
     function scrollToPosition(value, smooth) {
-        const points = offsets(), bounded = clamp(value), left = Math.floor(bounded), right = Math.min(3, left + 1);
+        const points = offsets(), bounded = clamp(value), left = Math.floor(bounded), right = Math.min(maxIndex, left + 1);
         list.scrollTo({ top: points[left] + (points[right] - points[left]) * (bounded - left), behavior: smooth && !reduced.matches ? 'smooth' : 'instant' });
     }
     function select(index, smooth = true) {
@@ -54,7 +55,7 @@
     });
     rail.addEventListener('pointermove', event => {
         if (pointer !== event.pointerId) return;
-        const delta = (event.clientX - downX) / ((rail.clientWidth - 8) / 4);
+        const delta = (event.clientX - downX) / ((rail.clientWidth - 8) / keys.length);
         if (Math.abs(event.clientX - downX) > 3) moved = true;
         if (!moved) return;
         dragging = true; rail.classList.add('is-dragging');
@@ -70,7 +71,7 @@
         if (cancelled || wasMoved) select(Math.round(clamp(position)));
         else {
             const bounds = rail.getBoundingClientRect();
-            select(Math.round(clamp((event.clientX - bounds.left - 4) / ((bounds.width - 8) / 4) - 0.5)));
+            select(Math.round(clamp((event.clientX - bounds.left - 4) / ((bounds.width - 8) / keys.length) - 0.5)));
         }
     }
     rail.addEventListener('pointerup', event => release(event));
@@ -79,10 +80,10 @@
         button.addEventListener('click', event => { if (event.detail === 0) select(i); });
         button.addEventListener('keydown', event => {
             let next = i;
-            if (event.key === 'ArrowRight') next = Math.min(3, i + 1);
+            if (event.key === 'ArrowRight') next = Math.min(maxIndex, i + 1);
             else if (event.key === 'ArrowLeft') next = Math.max(0, i - 1);
             else if (event.key === 'Home') next = 0;
-            else if (event.key === 'End') next = 3;
+            else if (event.key === 'End') next = maxIndex;
             else return;
             event.preventDefault(); buttons[next].focus(); select(next);
         });

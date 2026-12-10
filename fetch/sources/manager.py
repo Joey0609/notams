@@ -88,8 +88,7 @@ def _source_registry():
     from .daip import DAIPDataSource
     from .dins import DINSDataSource
     from .faa import FAADataSource
-    from .msi import MSIDataSource
-    from .msa import MSADataSource
+    from .msi import MSIDataSource, NGAMSIDataSource
     from .uscg import USCGDataSource
 
     return {
@@ -97,6 +96,6 @@ def _source_registry():
         'daip': DAIPDataSource,
         'dins': DINSDataSource,
         'msi': MSIDataSource,
-        'msa': MSADataSource,
+        'msi_nga': NGAMSIDataSource,
         'uscg': USCGDataSource,
     }
