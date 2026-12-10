@@ -1,4 +1,4 @@
-:root {--notam-source-color:#34495e;--msi-source-color:#16a085;--msa-source-color:#c2410c;--notmar-source-color:#7c3aed;}
+:root {color-scheme:only light;--notam-source-color:#34495e;--msi-source-color:#16a085;--msa-source-color:#c2410c;--notmar-source-color:#7c3aed;}
 /* 临时暂停服务弹窗：地图仍保持可见，仅覆盖交互界面 */
 .site-pause-overlay {
     position: fixed;
