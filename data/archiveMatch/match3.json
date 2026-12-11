@@ -1461,22 +1461,22 @@
         "FIR": "",
         "source_file": "2026-12.json",
         "source_index": 16,
-        "classify_key": "c276367989",
+        "classify_key": "c195913697",
         "Overlapping_Area": 0.0,
         "Center_Distance": 77.1,
         "RelatedItems": [
             {
-                "CODE": "A1892/26",
-                "GEOMETRY": "PATH|M=S0805E15352|L=S0915E15450|L=S0925E15437|L=S0649E15251|L=S0640E15304|Z",
+                "CODE": "A1901/26",
+                "GEOMETRY": "PATH|M=S0915E15450|L=S0925E15437|L=S0649E15251|L=S0640E15304|Z",
                 "TIME": "15 DEC 03:15 2026 UNTIL 15 DEC 04:46 2026",
-                "PLATID": "AYPM_I_AYPMYNYX_A1892_26",
-                "RAWMESSAGE": "A1892/26 NOTAMR A1837/26\r\nQ)AYPM/QRALW/IV/NBO/W/000/999/\r\nA)AYPM B)2612150315 C)2612150446\r\nE)CTN FOREIGN UNBURNED DEBRIS EXP TO FALL ON PSN 08 05 S 153 52 E\r\n(SOLOMON SEA) WI BDRY: 09 15 S 154 50 E - 09 25 S 154 37 E - 06 49\r\nS 152 51 E - 06 40 S 153 04 E, DUE TO AEROSPACE FLT ACT.\r\nF)SFC G)UNL\n\nCREATED: 11 DEC 2026 00:42\nSOURCE: AYPMYNYX",
+                "PLATID": "AYPM_I_AYPMYNYX_A1901_26",
+                "RAWMESSAGE": "A1901/26 NOTAMR A1892/26\r\nQ)AYPM/QRALW/IV/NBO/W/000/999/\r\nA)AYPM B)2612150315 C)2612150446\r\nE)CTN FOREIGN UNBURNED DEBRIS EXP TO FALL WI AYPM FIR (SOLOMON SEA),\r\nAREA BOUNDED BY 09 15 S 154 50 E - 09 25 S 154 37 E - 06 49\r\nS 152 51 E - 06 40 S 153 04 E - 09 15 S 154 50 E, DUE TO AEROSPACE\r\nFLT ACT.\r\nF)SFC G)UNL\n\nCREATED: 11 DEC 2026 03:49\nSOURCE: AYPMYNYX",
                 "ALTITUDE": "0 ~ INF 米",
                 "SOURCE": "NOTAM",
                 "FIR": "",
                 "source_file": "2026-12.json",
                 "source_index": 0,
-                "GroupKey": "c276367989",
+                "GroupKey": "c195913697",
                 "IsSameGroup": true,
                 "parent_index": 3
             }
