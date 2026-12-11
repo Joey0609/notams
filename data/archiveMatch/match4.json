@@ -128,38 +128,6 @@
         ]
     },
     {
-        "CODE": "A4230/24",
-        "GEOMETRY": "PATH|M=N333400E1103100|L=N333200E1104400|L=N331000E1104100|L=N331100E1102700|Z",
-        "TIME": "14 DEC 17:52 2024 UNTIL 14 DEC 19:10 2024",
-        "PLATID": "74575907",
-        "RAWMESSAGE": "A4230/24 NOTAMN\nQ) ZXXX/QRDCA/IV/BO/W/000/999/3322N11036E013\nA) ZLHW ZHWH B) 2412141752 C) 2412141910 \nE) A TEMPORARY DANGER AREA ESTABLISHED BOUNDED BY:\nN333400E1103100-N333200E1104400-N331000E1104100-N331100E1102700 \nBACK TO START. \nVERTICAL LIMITS:SFC-UNL.\nF) SFC G) UNL",
-        "ALTITUDE": "0 ~ INF 米",
-        "SOURCE": "NOTAM",
-        "FIR": "",
-        "source_file": "2024-12.json",
-        "source_index": 19,
-        "classify_key": "c43420403",
-        "Overlapping_Area": 29.4,
-        "Center_Distance": -1.0,
-        "RelatedItems": [
-            {
-                "CODE": "A4231/24",
-                "GEOMETRY": "PATH|M=N303500E1095700|L=N303300E1101900|L=N295400E1101300|L=N295700E1095100|Z",
-                "TIME": "14 DEC 17:53 2024 UNTIL 14 DEC 19:15 2024",
-                "PLATID": "74575922",
-                "RAWMESSAGE": "A4231/24 NOTAMN\nQ) ZHWH/QRDCA/IV/BO/W/000/999/3015N11005E022\nA) ZHWH B) 2412141753 C) 2412141915 \nE) A TEMPORARY DANGER AREA ESTABLISHED BOUNDED BY:\nN303500E1095700-N303300E1101900-N295400E1101300-N295700E1095100 \nBACK TO START. \nVERTICAL LIMITS:SFC-UNL.\nF) SFC G) UNL",
-                "ALTITUDE": "0 ~ INF 米",
-                "SOURCE": "NOTAM",
-                "FIR": "",
-                "source_file": "2024-12.json",
-                "source_index": 20,
-                "GroupKey": "c43420403",
-                "IsSameGroup": true,
-                "parent_index": 4
-            }
-        ]
-    },
-    {
         "CODE": "A5897/26",
         "GEOMETRY": "PATH|M=N333400E1103100|L=N333200E1104400|L=N331000E1104100|L=N331100E1102700|Z",
         "TIME": "18 NOV 22:43 2026 UNTIL 18 NOV 23:05 2026",
@@ -186,6 +154,38 @@
                 "source_file": "2026-11.json",
                 "source_index": 21,
                 "GroupKey": "c331032173",
+                "IsSameGroup": true,
+                "parent_index": 4
+            }
+        ]
+    },
+    {
+        "CODE": "A4230/24",
+        "GEOMETRY": "PATH|M=N333400E1103100|L=N333200E1104400|L=N331000E1104100|L=N331100E1102700|Z",
+        "TIME": "14 DEC 17:52 2024 UNTIL 14 DEC 19:10 2024",
+        "PLATID": "74575907",
+        "RAWMESSAGE": "A4230/24 NOTAMN\nQ) ZXXX/QRDCA/IV/BO/W/000/999/3322N11036E013\nA) ZLHW ZHWH B) 2412141752 C) 2412141910 \nE) A TEMPORARY DANGER AREA ESTABLISHED BOUNDED BY:\nN333400E1103100-N333200E1104400-N331000E1104100-N331100E1102700 \nBACK TO START. \nVERTICAL LIMITS:SFC-UNL.\nF) SFC G) UNL",
+        "ALTITUDE": "0 ~ INF 米",
+        "SOURCE": "NOTAM",
+        "FIR": "",
+        "source_file": "2024-12.json",
+        "source_index": 19,
+        "classify_key": "c43420403",
+        "Overlapping_Area": 29.4,
+        "Center_Distance": -1.0,
+        "RelatedItems": [
+            {
+                "CODE": "A4231/24",
+                "GEOMETRY": "PATH|M=N303500E1095700|L=N303300E1101900|L=N295400E1101300|L=N295700E1095100|Z",
+                "TIME": "14 DEC 17:53 2024 UNTIL 14 DEC 19:15 2024",
+                "PLATID": "74575922",
+                "RAWMESSAGE": "A4231/24 NOTAMN\nQ) ZHWH/QRDCA/IV/BO/W/000/999/3015N11005E022\nA) ZHWH B) 2412141753 C) 2412141915 \nE) A TEMPORARY DANGER AREA ESTABLISHED BOUNDED BY:\nN303500E1095700-N303300E1101900-N295400E1101300-N295700E1095100 \nBACK TO START. \nVERTICAL LIMITS:SFC-UNL.\nF) SFC G) UNL",
+                "ALTITUDE": "0 ~ INF 米",
+                "SOURCE": "NOTAM",
+                "FIR": "",
+                "source_file": "2024-12.json",
+                "source_index": 20,
+                "GroupKey": "c43420403",
                 "IsSameGroup": true,
                 "parent_index": 4
             }
@@ -619,38 +619,6 @@
         ]
     },
     {
-        "CODE": "A3333/23",
-        "GEOMETRY": "PATH|M=N3212E10947|L=N3208E11013|L=N3130E11005|L=N3134E10939|Z",
-        "TIME": "31 OCT 22:41 2023 UNTIL 31 OCT 23:33 2023",
-        "PLATID": "70031484",
-        "RAWMESSAGE": "A3333/23 NOTAMN\nQ) ZHWH/QRDCA/IV/BO/W/000/999/3151N10956E022\nA) ZHWH B) 2310312241 C) 2310312333 \nE) A TEMPORARY DANGER AREA ESTABLISHED BOUNDED BY:\nN3212E10947-N3208E11013-N3130E11005-N3134E10939,BACK TO START. \nVERTICAL LIMITS:SFC-UNL. \nF) SFC G) UNL",
-        "ALTITUDE": "0 ~ INF 米",
-        "SOURCE": "NOTAM",
-        "FIR": "",
-        "source_file": "2023-10.json",
-        "source_index": 7,
-        "classify_key": "c576027555",
-        "Overlapping_Area": 0.0,
-        "Center_Distance": 181.0,
-        "RelatedItems": [
-            {
-                "CODE": "A3335/23",
-                "GEOMETRY": "PATH|M=N1857E10731|L=N1853E10801|L=N1809E10754|L=N1813E10725|Z",
-                "TIME": "31 OCT 22:42 2023 UNTIL 31 OCT 23:35 2023",
-                "PLATID": "70031547",
-                "RAWMESSAGE": "A3335/23 NOTAMN\nQ) ZXXX/QRDCA/IV/BO/W/000/999/1833N10742E027\nA) ZBBB ZJSA B) 2310312242 C) 2310312335 \nE) A TEMPORARY DANGER AREA ESTABLISHED BOUNDED BY:\nN1857E10731-N1853E10801-N1809E10754-N1813E10725,BACK TO START(ONLY \nTHE AREA OF FIR ZJSA) .\nVERTICAL LIMITS:SFC-UNL.\nF) SFC G) UNL",
-                "ALTITUDE": "0 ~ INF 米",
-                "SOURCE": "NOTAM",
-                "FIR": "",
-                "source_file": "2023-10.json",
-                "source_index": 8,
-                "GroupKey": "c576027555",
-                "IsSameGroup": true,
-                "parent_index": 4
-            }
-        ]
-    },
-    {
         "CODE": "A1711/24",
         "GEOMETRY": "PATH|M=N321200E1094700|L=N320800E1101300|L=N313000E1100500|L=N313400E1093900|Z",
         "TIME": "04 JUL 22:41 2024 UNTIL 04 JUL 23:33 2024",
@@ -692,6 +660,38 @@
                 "source_file": "2024-07.json",
                 "source_index": 9,
                 "GroupKey": "c111718841",
+                "IsSameGroup": true,
+                "parent_index": 4
+            }
+        ]
+    },
+    {
+        "CODE": "A3333/23",
+        "GEOMETRY": "PATH|M=N3212E10947|L=N3208E11013|L=N3130E11005|L=N3134E10939|Z",
+        "TIME": "31 OCT 22:41 2023 UNTIL 31 OCT 23:33 2023",
+        "PLATID": "70031484",
+        "RAWMESSAGE": "A3333/23 NOTAMN\nQ) ZHWH/QRDCA/IV/BO/W/000/999/3151N10956E022\nA) ZHWH B) 2310312241 C) 2310312333 \nE) A TEMPORARY DANGER AREA ESTABLISHED BOUNDED BY:\nN3212E10947-N3208E11013-N3130E11005-N3134E10939,BACK TO START. \nVERTICAL LIMITS:SFC-UNL. \nF) SFC G) UNL",
+        "ALTITUDE": "0 ~ INF 米",
+        "SOURCE": "NOTAM",
+        "FIR": "",
+        "source_file": "2023-10.json",
+        "source_index": 7,
+        "classify_key": "c576027555",
+        "Overlapping_Area": 0.0,
+        "Center_Distance": 181.0,
+        "RelatedItems": [
+            {
+                "CODE": "A3335/23",
+                "GEOMETRY": "PATH|M=N1857E10731|L=N1853E10801|L=N1809E10754|L=N1813E10725|Z",
+                "TIME": "31 OCT 22:42 2023 UNTIL 31 OCT 23:35 2023",
+                "PLATID": "70031547",
+                "RAWMESSAGE": "A3335/23 NOTAMN\nQ) ZXXX/QRDCA/IV/BO/W/000/999/1833N10742E027\nA) ZBBB ZJSA B) 2310312242 C) 2310312335 \nE) A TEMPORARY DANGER AREA ESTABLISHED BOUNDED BY:\nN1857E10731-N1853E10801-N1809E10754-N1813E10725,BACK TO START(ONLY \nTHE AREA OF FIR ZJSA) .\nVERTICAL LIMITS:SFC-UNL.\nF) SFC G) UNL",
+                "ALTITUDE": "0 ~ INF 米",
+                "SOURCE": "NOTAM",
+                "FIR": "",
+                "source_file": "2023-10.json",
+                "source_index": 8,
+                "GroupKey": "c576027555",
                 "IsSameGroup": true,
                 "parent_index": 4
             }
@@ -838,38 +838,6 @@
         ]
     },
     {
-        "CODE": "A4460/25",
-        "GEOMETRY": "PATH|M=N331500E1082700|L=N331800E1083300|L=N331700E1084500|L=N325900E1085700|L=N324900E1085400|L=N324600E1084700|L=N325200E1083500|L=N330500E1082700|Z",
-        "TIME": "29 NOV 03:55 2025 UNTIL 29 NOV 06:20 2025",
-        "PLATID": "78737894",
-        "RAWMESSAGE": "A4460/25 NOTAMN\nQ) ZLHW/QRDCA/IV/BO/W/000/999/3301N10840E017\nA) ZLHW B) 2511290355 C) 2511290620 \nE) A TEMPORARY DANGER AREA ESTABLISHED BOUNDED BY:\nN331500E1082700-N331800E1083300-N331700E1084500-N325900E1085700-  \nN324900E1085400-N324600E1084700-N325200E1083500-N330500E1082700, \nBACK TO START.VERTICAL LIMITS:SFC-UNL.\nAIRCRAFT ARE FORBIDDEN TO FLY INTO THE AREA.\nF) SFC G) UNL",
-        "ALTITUDE": "0 ~ INF 米",
-        "SOURCE": "NOTAM",
-        "FIR": "",
-        "source_file": "2025-11.json",
-        "source_index": 28,
-        "classify_key": "c116166996",
-        "Overlapping_Area": 0.0,
-        "Center_Distance": 197.2,
-        "RelatedItems": [
-            {
-                "CODE": "A4459/25",
-                "GEOMETRY": "PATH|M=N383700E1033200|L=N382300E1034700|L=N381200E1033100|L=N382600E1031600|Z",
-                "TIME": "29 NOV 03:52 2025 UNTIL 29 NOV 06:09 2025",
-                "PLATID": "78737884",
-                "RAWMESSAGE": "A4459/25 NOTAMN\nQ) ZLHW/QRDCA/IV/BO/W/000/999/3824N10331E013\nA) ZLHW B) 2511290352 C) 2511290609 \nE) A TEMPORARY DANGER AREA ESTABLISHED BOUNDED BY:\nN383700E1033200-N382300E1034700-N381200E1033100-N382600E1031600,\nBACK TO START.VERTICAL LIMITS:SFC-UNL.\nAIRCRAFT ARE FORBIDDEN TO FLY INTO THE AREA.\nF) SFC G) UNL",
-                "ALTITUDE": "0 ~ INF 米",
-                "SOURCE": "NOTAM",
-                "FIR": "",
-                "source_file": "2025-11.json",
-                "source_index": 27,
-                "GroupKey": "c116166996",
-                "IsSameGroup": true,
-                "parent_index": 4
-            }
-        ]
-    },
-    {
         "CODE": "A4478/25",
         "GEOMETRY": "PATH|M=N331500E1082700|L=N331800E1083300|L=N331700E1084500|L=N325900E1085700|L=N324900E1085400|L=N324600E1084700|L=N325200E1083500|L=N330500E1082700|Z",
         "TIME": "01 DEC 03:55 2025 UNTIL 01 DEC 06:20 2025",
@@ -928,6 +896,38 @@
                 "source_file": "2025-12.json",
                 "source_index": 9,
                 "GroupKey": "c716693917",
+                "IsSameGroup": true,
+                "parent_index": 4
+            }
+        ]
+    },
+    {
+        "CODE": "A4460/25",
+        "GEOMETRY": "PATH|M=N331500E1082700|L=N331800E1083300|L=N331700E1084500|L=N325900E1085700|L=N324900E1085400|L=N324600E1084700|L=N325200E1083500|L=N330500E1082700|Z",
+        "TIME": "29 NOV 03:55 2025 UNTIL 29 NOV 06:20 2025",
+        "PLATID": "78737894",
+        "RAWMESSAGE": "A4460/25 NOTAMN\nQ) ZLHW/QRDCA/IV/BO/W/000/999/3301N10840E017\nA) ZLHW B) 2511290355 C) 2511290620 \nE) A TEMPORARY DANGER AREA ESTABLISHED BOUNDED BY:\nN331500E1082700-N331800E1083300-N331700E1084500-N325900E1085700-  \nN324900E1085400-N324600E1084700-N325200E1083500-N330500E1082700, \nBACK TO START.VERTICAL LIMITS:SFC-UNL.\nAIRCRAFT ARE FORBIDDEN TO FLY INTO THE AREA.\nF) SFC G) UNL",
+        "ALTITUDE": "0 ~ INF 米",
+        "SOURCE": "NOTAM",
+        "FIR": "",
+        "source_file": "2025-11.json",
+        "source_index": 28,
+        "classify_key": "c116166996",
+        "Overlapping_Area": 0.0,
+        "Center_Distance": 197.2,
+        "RelatedItems": [
+            {
+                "CODE": "A4459/25",
+                "GEOMETRY": "PATH|M=N383700E1033200|L=N382300E1034700|L=N381200E1033100|L=N382600E1031600|Z",
+                "TIME": "29 NOV 03:52 2025 UNTIL 29 NOV 06:09 2025",
+                "PLATID": "78737884",
+                "RAWMESSAGE": "A4459/25 NOTAMN\nQ) ZLHW/QRDCA/IV/BO/W/000/999/3824N10331E013\nA) ZLHW B) 2511290352 C) 2511290609 \nE) A TEMPORARY DANGER AREA ESTABLISHED BOUNDED BY:\nN383700E1033200-N382300E1034700-N381200E1033100-N382600E1031600,\nBACK TO START.VERTICAL LIMITS:SFC-UNL.\nAIRCRAFT ARE FORBIDDEN TO FLY INTO THE AREA.\nF) SFC G) UNL",
+                "ALTITUDE": "0 ~ INF 米",
+                "SOURCE": "NOTAM",
+                "FIR": "",
+                "source_file": "2025-11.json",
+                "source_index": 27,
+                "GroupKey": "c116166996",
                 "IsSameGroup": true,
                 "parent_index": 4
             }
