@@ -392,7 +392,6 @@
     },
     "MSI_DATA": {
         "CODE": [
-            "JAPAN NAVTEX 26-2324",
             "JAPAN NAVTEX 26-2404 AREA 1",
             "JAPAN NAVTEX 26-2404 AREA 2",
             "NAVAREA IV 1194/26 AREA 1",
@@ -419,7 +418,6 @@
             "琼航警276/26"
         ],
         "TIME": [
-            "06 DEC 23:00 2026 UNTIL 07 DEC 08:00 2026;11 DEC 23:00 2026 UNTIL 12 DEC 08:00 2026;12 DEC 23:00 2026 UNTIL 13 DEC 08:00 2026;07 DEC 23:00 2026 UNTIL 08 DEC 08:00 2026;09 DEC 23:00 2026 UNTIL 10 DEC 08:00 2026;10 DEC 23:00 2026 UNTIL 11 DEC 08:00 2026",
             "15 DEC 02:00 2026 UNTIL 15 DEC 08:00 2026",
             "15 DEC 02:00 2026 UNTIL 15 DEC 08:00 2026",
             "14 DEC 17:30 2026 UNTIL 14 DEC 23:15 2026;15 DEC 17:30 2026 UNTIL 15 DEC 23:15 2026;16 DEC 17:30 2026 UNTIL 16 DEC 23:15 2026;17 DEC 17:30 2026 UNTIL 17 DEC 23:15 2026",
@@ -446,7 +444,6 @@
             "14 DEC 06:20 2026 UNTIL 14 DEC 08:20 2026;15 DEC 06:20 2026 UNTIL 15 DEC 08:20 2026"
         ],
         "PLATID": [
-            "https://www.sealagom.com/coastal/29/message/62029/",
             "https://www.sealagom.com/coastal/29/message/64825/#A1",
             "https://www.sealagom.com/coastal/29/message/64825/#A2",
             "https://www.sealagom.com/navarea/4/message/26454/#A1",
@@ -473,7 +470,6 @@
             "https://www.sealagom.com/coastal/167/message/65237/"
         ],
         "RAWMESSAGE": [
-            "GOTO RETTO, SOUTHWARD.\nROCKET FIRING. 2300Z TO 0800Z COMMENCING\nDAILY 06, 11 AND 12 DEC,\nALTERNATE 2300Z TO 0800Z COMMENCING\nDAILY 07, 09 AND 10 DEC.\nAREA BETWEEN 31-47-12N 32-20-12N AND\n128-45-52E 129-09-52E.\nCANCEL THIS MSG 130900Z DEC.",
             "OKINAWA SHIMA EASTWARD.\nSPACE DEBRIS. 150200Z TO 150800Z DEC.\nAREAS BOUNDED BY\nA. 26-44.99N 129-09.14E\n26-55.20N 129-23.22E\n26-11.11N 130-02.99E\n26-00.97N 129-48.95E.\nB. 26-29.45N 129-22.94E\n26-39.63N 129-37.01E\n25-55.46N 130-16.59E\n25-45.35N 130-02.55E.\nCANCEL THIS MSG 150900Z DEC.",
             "OKINAWA SHIMA EASTWARD.\nSPACE DEBRIS. 150200Z TO 150800Z DEC.\nAREAS BOUNDED BY\nA. 26-44.99N 129-09.14E\n26-55.20N 129-23.22E\n26-11.11N 130-02.99E\n26-00.97N 129-48.95E.\nB. 26-29.45N 129-22.94E\n26-39.63N 129-37.01E\n25-55.46N 130-16.59E\n25-45.35N 130-02.55E.\nCANCEL THIS MSG 150900Z DEC.",
             "NORTH ATLANTIC.\nVIRGINIA.\n1. HAZARDOUS OPERATIONS, ROCKET LAUNCHING\n   141730Z TO 142315Z DEC, ALTERNATE\n   1730Z TO 2315Z DAILY 15 THRU 17 DEC\n   IN AREAS WITHIN:\n   A. 11 MILES OF 37-45.92N 075-19.38W.\n   B. 106 MILES OF 35-06.89N 070-49.28W.\n   C. 256 MILES OF 28-31.61N 061-58.80W.\n   D. 446 MILES OF 09-12.35N 041-36.43W.\n2. CANCEL THIS MSG 180015Z DEC 26.",
@@ -523,11 +519,9 @@
             "None",
             "None",
             "None",
-            "None",
             "None"
         ],
         "SOURCE": [
-            "MSI",
             "MSI",
             "MSI",
             "MSI",
@@ -577,11 +571,9 @@
             "UNKNOWN",
             "UNKNOWN",
             "UNKNOWN",
-            "UNKNOWN",
             "UNKNOWN"
         ],
         "GEOMETRY": [
-            "PATH|M=N314712E1284552|L=N314712E1290952|L=N322012E1290952|L=N322012E1284552|Z",
             "PATH|M=N264459E1290908|L=N265512E1292313|L=N261107E1300259|L=N260058E1294857|Z",
             "PATH|M=N262927E1292256|L=N263938E1293701|L=N255528E1301635|L=N254521E1300233|Z",
             "CIRCLE|C=N374555W0751923|R=11NM",
@@ -624,9 +616,6 @@
                 "NAVAREA XII 873/26 AREA 1",
                 "NAVAREA XII 873/26 AREA 2"
             ],
-            "c518861154": [
-                "JAPAN NAVTEX 26-2324"
-            ],
             "c682425064": [
                 "NAVAREA XIV 350/26 AREA 1",
                 "NAVAREA XIV 350/26 AREA 2",
@@ -660,8 +649,8 @@
                 "NAVAREA X 134/26"
             ]
         },
-        "NUM": 25,
-        "HASH": "459eb2868c1c5601923cad956038e4f40a4a0fb7cfe31d2b8aec1cb9c62d5d32"
+        "NUM": 24,
+        "HASH": "62536169a3f5716e61214869b6643cea0a3fe1749449924c0d71142e431300f5"
     },
     "USCG_NOTMAR_DATA": {
         "CODE": [
@@ -763,7 +752,7 @@
         "NUM": 8,
         "HASH": "efb560f8b9224001be67dcac84217c9b447e54cc0216d397eb8bdb4402f0b59e"
     },
-    "HASH": "95cd7c418b8e25f621b0f944e2319c0b8f56766d5024f3509ead4cfb9dc840c3",
+    "HASH": "3bc669bcd789ef5baa52a590bf72111b4eaa55935bc7a01d8eb197da831ad064",
     "HASH_NOTAM": "4ce3c463449f8fb9ec8348074e5286b716901ef0423214d09a1153a625a6ac33",
     "HASH_FOCUSED": "bdf6ded2df9559149c2924b110fe4146fdbf99addfb14728b94294d701f0d161",
     "FETCH_VALID": true,
@@ -1104,7 +1093,6 @@
         },
         "msi": {
             "CODE": [
-                "JAPAN NAVTEX 26-2324",
                 "JAPAN NAVTEX 26-2404 AREA 1",
                 "JAPAN NAVTEX 26-2404 AREA 2",
                 "NAVAREA IV 1194/26 AREA 1",
@@ -1131,7 +1119,6 @@
                 "琼航警276/26"
             ],
             "TIME": [
-                "06 DEC 23:00 2026 UNTIL 07 DEC 08:00 2026;11 DEC 23:00 2026 UNTIL 12 DEC 08:00 2026;12 DEC 23:00 2026 UNTIL 13 DEC 08:00 2026;07 DEC 23:00 2026 UNTIL 08 DEC 08:00 2026;09 DEC 23:00 2026 UNTIL 10 DEC 08:00 2026;10 DEC 23:00 2026 UNTIL 11 DEC 08:00 2026",
                 "15 DEC 02:00 2026 UNTIL 15 DEC 08:00 2026",
                 "15 DEC 02:00 2026 UNTIL 15 DEC 08:00 2026",
                 "14 DEC 17:30 2026 UNTIL 14 DEC 23:15 2026;15 DEC 17:30 2026 UNTIL 15 DEC 23:15 2026;16 DEC 17:30 2026 UNTIL 16 DEC 23:15 2026;17 DEC 17:30 2026 UNTIL 17 DEC 23:15 2026",
@@ -1158,7 +1145,6 @@
                 "14 DEC 06:20 2026 UNTIL 14 DEC 08:20 2026;15 DEC 06:20 2026 UNTIL 15 DEC 08:20 2026"
             ],
             "PLATID": [
-                "https://www.sealagom.com/coastal/29/message/62029/",
                 "https://www.sealagom.com/coastal/29/message/64825/#A1",
                 "https://www.sealagom.com/coastal/29/message/64825/#A2",
                 "https://www.sealagom.com/navarea/4/message/26454/#A1",
@@ -1185,7 +1171,6 @@
                 "https://www.sealagom.com/coastal/167/message/65237/"
             ],
             "RAWMESSAGE": [
-                "GOTO RETTO, SOUTHWARD.\nROCKET FIRING. 2300Z TO 0800Z COMMENCING\nDAILY 06, 11 AND 12 DEC,\nALTERNATE 2300Z TO 0800Z COMMENCING\nDAILY 07, 09 AND 10 DEC.\nAREA BETWEEN 31-47-12N 32-20-12N AND\n128-45-52E 129-09-52E.\nCANCEL THIS MSG 130900Z DEC.",
                 "OKINAWA SHIMA EASTWARD.\nSPACE DEBRIS. 150200Z TO 150800Z DEC.\nAREAS BOUNDED BY\nA. 26-44.99N 129-09.14E\n26-55.20N 129-23.22E\n26-11.11N 130-02.99E\n26-00.97N 129-48.95E.\nB. 26-29.45N 129-22.94E\n26-39.63N 129-37.01E\n25-55.46N 130-16.59E\n25-45.35N 130-02.55E.\nCANCEL THIS MSG 150900Z DEC.",
                 "OKINAWA SHIMA EASTWARD.\nSPACE DEBRIS. 150200Z TO 150800Z DEC.\nAREAS BOUNDED BY\nA. 26-44.99N 129-09.14E\n26-55.20N 129-23.22E\n26-11.11N 130-02.99E\n26-00.97N 129-48.95E.\nB. 26-29.45N 129-22.94E\n26-39.63N 129-37.01E\n25-55.46N 130-16.59E\n25-45.35N 130-02.55E.\nCANCEL THIS MSG 150900Z DEC.",
                 "NORTH ATLANTIC.\nVIRGINIA.\n1. HAZARDOUS OPERATIONS, ROCKET LAUNCHING\n   141730Z TO 142315Z DEC, ALTERNATE\n   1730Z TO 2315Z DAILY 15 THRU 17 DEC\n   IN AREAS WITHIN:\n   A. 11 MILES OF 37-45.92N 075-19.38W.\n   B. 106 MILES OF 35-06.89N 070-49.28W.\n   C. 256 MILES OF 28-31.61N 061-58.80W.\n   D. 446 MILES OF 09-12.35N 041-36.43W.\n2. CANCEL THIS MSG 180015Z DEC 26.",
@@ -1235,11 +1220,9 @@
                 "None",
                 "None",
                 "None",
-                "None",
                 "None"
             ],
             "SOURCE": [
-                "MSI",
                 "MSI",
                 "MSI",
                 "MSI",
@@ -1289,11 +1272,9 @@
                 "UNKNOWN",
                 "UNKNOWN",
                 "UNKNOWN",
-                "UNKNOWN",
                 "UNKNOWN"
             ],
             "GEOMETRY": [
-                "PATH|M=N314712E1284552|L=N314712E1290952|L=N322012E1290952|L=N322012E1284552|Z",
                 "PATH|M=N264459E1290908|L=N265512E1292313|L=N261107E1300259|L=N260058E1294857|Z",
                 "PATH|M=N262927E1292256|L=N263938E1293701|L=N255528E1301635|L=N254521E1300233|Z",
                 "CIRCLE|C=N374555W0751923|R=11NM",
