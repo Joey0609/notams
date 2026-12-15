@@ -707,7 +707,9 @@
     "HASH_NOTAM": "0bf7dbdc18fa11585665c8c11bd4d2dba2fad10442656764ef335b5c8bfd5fc0",
     "HASH_FOCUSED": "88fdabc5f8d5fbbc275bf2051e02e9d9e41a6551106edc214970e50b15060afe",
     "FETCH_VALID": true,
-    "FAILED_SOURCES": [],
+    "FAILED_SOURCES": [
+        "daip"
+    ],
     "SOURCE_SNAPSHOTS": {
         "daip": {
             "CODE": [
