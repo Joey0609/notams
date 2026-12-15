@@ -1461,10 +1461,25 @@
         "FIR": "",
         "source_file": "2026-12.json",
         "source_index": 14,
-        "classify_key": "c128897941",
+        "classify_key": "c921414828",
         "Overlapping_Area": 0.0,
         "Center_Distance": 77.1,
         "RelatedItems": [
+            {
+                "CODE": "A1933/26",
+                "GEOMETRY": "PATH|M=S0915E15450|L=S0925E15437|L=S0649E15251|L=S0640E15304|Z",
+                "TIME": "16 DEC 03:15 2026 UNTIL 16 DEC 04:46 2026",
+                "PLATID": "AYPM_I_AYPMYNYX_A1933_26",
+                "RAWMESSAGE": "A1933/26 NOTAMR A1901/26\r\nQ)AYPM/QRALW/IV/NBO/W/000/999/\r\nA)AYPM B)2612160315 C)2612160446\r\nE)CTN FOREIGN UNBURNED DEBRIS EXP TO FALL WI AYPM FIR (SOLOMON SEA),\r\nAREA BOUNDED BY 09 15 S 154 50 E - 09 25 S 154 37 E - 06 49\r\nS 152 51 E - 06 40 S 153 04 E - 09 15 S 154 50 E, DUE TO AEROSPACE\r\nFLT ACT.\r\nF)SFC G)UNL\n\nCREATED: 14 DEC 2026 22:07\nSOURCE: AYPMYNYX",
+                "ALTITUDE": "0 ~ INF 米",
+                "SOURCE": "NOTAM",
+                "FIR": "",
+                "source_file": "2026-12.json",
+                "source_index": 0,
+                "GroupKey": "c921414828",
+                "IsSameGroup": true,
+                "parent_index": 1
+            },
             {
                 "CODE": "P6363/26",
                 "GEOMETRY": "PATH|M=N2645E12909|L=N2630E12922|L=N2600E12949|L=N2545E13003|L=N2555E13017|L=N2611E13003|L=N2656E12923|Z",
@@ -1476,7 +1491,7 @@
                 "FIR": "",
                 "source_file": "2026-12.json",
                 "source_index": 26,
-                "GroupKey": "c128897941",
+                "GroupKey": "c921414828",
                 "IsSameGroup": true,
                 "parent_index": 1
             }
