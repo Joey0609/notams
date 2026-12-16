@@ -1,21 +1,5 @@
 [
     {
-        "CODE": "A6107/26",
-        "GEOMETRY": "PATH|M=N380800E1075600|L=N375700E1080000|L=N375100E1073300|L=N380200E1072900|Z",
-        "TIME": "27 NOV 12:53 2026 UNTIL 27 NOV 13:15 2026",
-        "PLATID": "ZLHW_I_ZBBBYNYX_A6107_26",
-        "RAWMESSAGE": "A6107/26 NOTAMN\r\nQ)ZLHW/QRDCA/IV/BO/W/000/999/3800N10745E012\r\nA)ZLHW B)2611271253 C)2611271315 \r\nE) A TEMPORARY DANGER AREA ESTABLISHED BOUNDED BY:\r\nN380800E1075600-N375700E1080000-N375100E1073300-N380200E1072900,\r\nBACK TO START.VERTICAL LIMITS:SFC-UNL.\r\nAIRCRAFT ARE FORBIDDEN TO FLY INTO THE AREA.\r\nF)SFC G)UNL\n\nCREATED: 20 NOV 2026 11:30\nSOURCE: ZBBBYNYX",
-        "ALTITUDE": "0 ~ INF 米",
-        "SOURCE": "NOTAM",
-        "FIR": "",
-        "source_file": "2026-11.json",
-        "source_index": 33,
-        "classify_key": "c127669620",
-        "Overlapping_Area": 100.0,
-        "Center_Distance": -1.0,
-        "RelatedItems": []
-    },
-    {
         "CODE": "A0064/26",
         "GEOMETRY": "PATH|M=N380200E1072900|L=N380800E1075600|L=N375700E1080000|L=N375100E1073300|Z",
         "TIME": "13 JAN 14:06 2026 UNTIL 13 JAN 14:27 2026",
@@ -27,6 +11,22 @@
         "source_file": "2026-01.json",
         "source_index": 8,
         "classify_key": "c347466324",
+        "Overlapping_Area": 100.0,
+        "Center_Distance": -1.0,
+        "RelatedItems": []
+    },
+    {
+        "CODE": "A6107/26",
+        "GEOMETRY": "PATH|M=N380800E1075600|L=N375700E1080000|L=N375100E1073300|L=N380200E1072900|Z",
+        "TIME": "27 NOV 12:53 2026 UNTIL 27 NOV 13:15 2026",
+        "PLATID": "ZLHW_I_ZBBBYNYX_A6107_26",
+        "RAWMESSAGE": "A6107/26 NOTAMN\r\nQ)ZLHW/QRDCA/IV/BO/W/000/999/3800N10745E012\r\nA)ZLHW B)2611271253 C)2611271315 \r\nE) A TEMPORARY DANGER AREA ESTABLISHED BOUNDED BY:\r\nN380800E1075600-N375700E1080000-N375100E1073300-N380200E1072900,\r\nBACK TO START.VERTICAL LIMITS:SFC-UNL.\r\nAIRCRAFT ARE FORBIDDEN TO FLY INTO THE AREA.\r\nF)SFC G)UNL\n\nCREATED: 20 NOV 2026 11:30\nSOURCE: ZBBBYNYX",
+        "ALTITUDE": "0 ~ INF 米",
+        "SOURCE": "NOTAM",
+        "FIR": "",
+        "source_file": "2026-11.json",
+        "source_index": 33,
+        "classify_key": "c127669620",
         "Overlapping_Area": 100.0,
         "Center_Distance": -1.0,
         "RelatedItems": []
@@ -269,6 +269,53 @@
         ]
     },
     {
+        "CODE": "A6358/26",
+        "GEOMETRY": "PATH|M=N392000E1071000|L=N391300E1073500|L=N390200E1073000|L=N390900E1070500|Z",
+        "TIME": "09 DEC 23:19 2026 UNTIL 09 DEC 23:41 2026",
+        "PLATID": "ZLHW_I_ZBBBYNYX_A6358_26",
+        "RAWMESSAGE": "A6358/26 NOTAMN\r\nQ)ZLHW/QRDCA/IV/BO/W/000/999/3911N10719E012\r\nA)ZLHW B)2612092319 C)2612092341 \r\nE) A TEMPORARY DANGER AREA ESTABLISHED BOUNDED BY:\r\nN392000E1071000-N391300E1073500-N390200E1073000-N390900E1070500,BAC\r\nK TO START.VERTICAL LIMITS:SFC-UNL.\r\nAIRCRAFT ARE FORBIDDEN TO FLY INTO THE AREA.\r\nF)SFC G)UNL\n\nCREATED: 04 DEC 2026 04:52\nSOURCE: ZBBBYNYX",
+        "ALTITUDE": "0 ~ INF 米",
+        "SOURCE": "NOTAM",
+        "FIR": "",
+        "source_file": "2026-12.json",
+        "source_index": 8,
+        "classify_key": "c398776912",
+        "Overlapping_Area": 0.0,
+        "Center_Distance": 137.2,
+        "RelatedItems": [
+            {
+                "CODE": "A6359/26",
+                "GEOMETRY": "PATH|M=N385000E1091200|L=N383800E1095100|L=N382200E1094300|L=N383300E1090400|Z",
+                "TIME": "09 DEC 23:20 2026 UNTIL 09 DEC 23:45 2026",
+                "PLATID": "ZLHW_I_ZBBBYNYX_A6359_26",
+                "RAWMESSAGE": "A6359/26 NOTAMN\r\nQ)ZLHW/QRDCA/IV/BO/W/000/999/3835N10927E019\r\nA)ZLHW B)2612092320 C)2612092345 \r\nE) A TEMPORARY DANGER AREA ESTABLISHED BOUNDED BY:\r\nN385000E1091200-N383800E1095100-N382200E1094300-N383300E1090400,BAC\r\nK TO START.VERTICAL LIMITS:SFC-UNL.\r\nAIRCRAFT ARE FORBIDDEN TO FLY INTO THE AREA.\r\nF)SFC G)UNL\n\nCREATED: 04 DEC 2026 04:53\nSOURCE: ZBBBYNYX",
+                "ALTITUDE": "0 ~ INF 米",
+                "SOURCE": "NOTAM",
+                "FIR": "",
+                "source_file": "2026-12.json",
+                "source_index": 9,
+                "GroupKey": "c398776912",
+                "IsSameGroup": true,
+                "parent_index": 3
+            },
+            {
+                "CODE": "P6153/26",
+                "GEOMETRY": "PATH|M=N303500E1255900|L=N300400E1265200|L=N293700E1263100|L=N300800E1253800|Z",
+                "TIME": "09 DEC 23:21 2026 UNTIL 09 DEC 23:48 2026",
+                "PLATID": "RJJJ_I_RJAAYNYX_P6153_26",
+                "RAWMESSAGE": "P6153/26 NOTAMN\r\nQ)RJJJ/QXXXX/IV/NBO/E/000/999/3006N12615E033\r\nA)RJJJ B)2612092321 C)2612092348\r\nE)DUE TO AN AEROSPACE FLIGHT ACTIVITY, THE FLIGHT SAFETY OF THE\r\nAIRCRAFT IN FOLLOWING AREA MAY BE AFFECTED ON DEC 09 2026.\r\n\r\nAREA:\r\n303500N1255900E - 300400N1265200E - 293700N1263100E - 300800N1253800E\r\n- 303500N1255900E\r\n\r\nALTITUDE:\r\nSFC - UNL\r\n\r\nRMK: ATC WILL NOT CLEAR IFR FLT THRU THIS AREA FOR THE FLIGHT SAFETY.\r\nF)SFC G)UNL\n\nCREATED: 04 DEC 2026 10:28\nSOURCE: RJAAYNYX",
+                "ALTITUDE": "0 ~ INF 米",
+                "SOURCE": "NOTAM",
+                "FIR": "",
+                "source_file": "2026-12.json",
+                "source_index": 26,
+                "GroupKey": "c398776912",
+                "IsSameGroup": true,
+                "parent_index": 3
+            }
+        ]
+    },
+    {
         "CODE": "A5284/26",
         "GEOMETRY": "PATH|M=N390900E1070500|L=N392000E1071000|L=N391300E1073500|L=N390200E1073000|Z",
         "TIME": "23 OCT 19:17 2026 UNTIL 23 OCT 19:39 2026",
@@ -325,53 +372,6 @@
                 "source_file": "2026-10.json",
                 "source_index": 25,
                 "GroupKey": "c444063804",
-                "IsSameGroup": true,
-                "parent_index": 3
-            }
-        ]
-    },
-    {
-        "CODE": "A6358/26",
-        "GEOMETRY": "PATH|M=N392000E1071000|L=N391300E1073500|L=N390200E1073000|L=N390900E1070500|Z",
-        "TIME": "09 DEC 23:19 2026 UNTIL 09 DEC 23:41 2026",
-        "PLATID": "ZLHW_I_ZBBBYNYX_A6358_26",
-        "RAWMESSAGE": "A6358/26 NOTAMN\r\nQ)ZLHW/QRDCA/IV/BO/W/000/999/3911N10719E012\r\nA)ZLHW B)2612092319 C)2612092341 \r\nE) A TEMPORARY DANGER AREA ESTABLISHED BOUNDED BY:\r\nN392000E1071000-N391300E1073500-N390200E1073000-N390900E1070500,BAC\r\nK TO START.VERTICAL LIMITS:SFC-UNL.\r\nAIRCRAFT ARE FORBIDDEN TO FLY INTO THE AREA.\r\nF)SFC G)UNL\n\nCREATED: 04 DEC 2026 04:52\nSOURCE: ZBBBYNYX",
-        "ALTITUDE": "0 ~ INF 米",
-        "SOURCE": "NOTAM",
-        "FIR": "",
-        "source_file": "2026-12.json",
-        "source_index": 8,
-        "classify_key": "c398776912",
-        "Overlapping_Area": 0.0,
-        "Center_Distance": 137.2,
-        "RelatedItems": [
-            {
-                "CODE": "A6359/26",
-                "GEOMETRY": "PATH|M=N385000E1091200|L=N383800E1095100|L=N382200E1094300|L=N383300E1090400|Z",
-                "TIME": "09 DEC 23:20 2026 UNTIL 09 DEC 23:45 2026",
-                "PLATID": "ZLHW_I_ZBBBYNYX_A6359_26",
-                "RAWMESSAGE": "A6359/26 NOTAMN\r\nQ)ZLHW/QRDCA/IV/BO/W/000/999/3835N10927E019\r\nA)ZLHW B)2612092320 C)2612092345 \r\nE) A TEMPORARY DANGER AREA ESTABLISHED BOUNDED BY:\r\nN385000E1091200-N383800E1095100-N382200E1094300-N383300E1090400,BAC\r\nK TO START.VERTICAL LIMITS:SFC-UNL.\r\nAIRCRAFT ARE FORBIDDEN TO FLY INTO THE AREA.\r\nF)SFC G)UNL\n\nCREATED: 04 DEC 2026 04:53\nSOURCE: ZBBBYNYX",
-                "ALTITUDE": "0 ~ INF 米",
-                "SOURCE": "NOTAM",
-                "FIR": "",
-                "source_file": "2026-12.json",
-                "source_index": 9,
-                "GroupKey": "c398776912",
-                "IsSameGroup": true,
-                "parent_index": 3
-            },
-            {
-                "CODE": "P6153/26",
-                "GEOMETRY": "PATH|M=N303500E1255900|L=N300400E1265200|L=N293700E1263100|L=N300800E1253800|Z",
-                "TIME": "09 DEC 23:21 2026 UNTIL 09 DEC 23:48 2026",
-                "PLATID": "RJJJ_I_RJAAYNYX_P6153_26",
-                "RAWMESSAGE": "P6153/26 NOTAMN\r\nQ)RJJJ/QXXXX/IV/NBO/E/000/999/3006N12615E033\r\nA)RJJJ B)2612092321 C)2612092348\r\nE)DUE TO AN AEROSPACE FLIGHT ACTIVITY, THE FLIGHT SAFETY OF THE\r\nAIRCRAFT IN FOLLOWING AREA MAY BE AFFECTED ON DEC 09 2026.\r\n\r\nAREA:\r\n303500N1255900E - 300400N1265200E - 293700N1263100E - 300800N1253800E\r\n- 303500N1255900E\r\n\r\nALTITUDE:\r\nSFC - UNL\r\n\r\nRMK: ATC WILL NOT CLEAR IFR FLT THRU THIS AREA FOR THE FLIGHT SAFETY.\r\nF)SFC G)UNL\n\nCREATED: 04 DEC 2026 10:28\nSOURCE: RJAAYNYX",
-                "ALTITUDE": "0 ~ INF 米",
-                "SOURCE": "NOTAM",
-                "FIR": "",
-                "source_file": "2026-12.json",
-                "source_index": 25,
-                "GroupKey": "c398776912",
                 "IsSameGroup": true,
                 "parent_index": 3
             }
@@ -504,38 +504,6 @@
         ]
     },
     {
-        "CODE": "A1261/24",
-        "GEOMETRY": "PATH|M=N3904E10827|L=N3903E10923|L=N3849E10923|L=N3850E10826|Z",
-        "TIME": "22 MAY 13:50 2024 UNTIL 22 MAY 14:47 2024",
-        "PLATID": "72480917",
-        "RAWMESSAGE": "A1261/24 NOTAMN\nQ) ZXXX/QRDCA/IV/BO/W/000/999/3856N10854E023\nA) ZLHW ZBPE B) 2405221350 C) 2405221447 \nE) A TEMPORARY DANGER AREA ESTABLISHED BOUNDED BY:\nN3904E10827-N3903E10923-N3849E10923-N3850E10826,\nBACK TO START. \nVERTICAL LIMITS:SFC-UNL.\nF) SFC G) UNL",
-        "ALTITUDE": "0 ~ INF 米",
-        "SOURCE": "NOTAM",
-        "FIR": "",
-        "source_file": "2024-05.json",
-        "source_index": 12,
-        "classify_key": "c696799587",
-        "Overlapping_Area": 0.0,
-        "Center_Distance": 146.8,
-        "RelatedItems": [
-            {
-                "CODE": "A1262/24",
-                "GEOMETRY": "PATH|M=N3751E08715|L=N3817E09014|L=N3754E09019|L=N3727E08721|Z",
-                "TIME": "22 MAY 13:52 2024 UNTIL 22 MAY 14:53 2024",
-                "PLATID": "72480919",
-                "RAWMESSAGE": "A1262/24 NOTAMN\nQ) ZXXX/QRDCA/IV/BO/W/000/999/3752N08847E073\nA) ZLHW ZWUQ B) 2405221352 C) 2405221453 \nE) A TEMPORARY DANGER AREA ESTABLISHED BOUNDED BY:\nN3751E08715-N3817E09014-N3754E09019-N3727E08721,\nBACK TO START. \nVERTICAL LIMITS:SFC-UNL.\nF) SFC G) UNL",
-                "ALTITUDE": "0 ~ INF 米",
-                "SOURCE": "NOTAM",
-                "FIR": "",
-                "source_file": "2024-05.json",
-                "source_index": 13,
-                "GroupKey": "c696799587",
-                "IsSameGroup": true,
-                "parent_index": 3
-            }
-        ]
-    },
-    {
         "CODE": "A0062/26",
         "GEOMETRY": "PATH|M=N390400E1082700|L=N390300E1092300|L=N384900E1092300|L=N385000E1082600|Z",
         "TIME": "11 JAN 07:23 2026 UNTIL 11 JAN 09:42 2026",
@@ -562,6 +530,38 @@
                 "source_file": "2026-01.json",
                 "source_index": 7,
                 "GroupKey": "c276117019",
+                "IsSameGroup": true,
+                "parent_index": 3
+            }
+        ]
+    },
+    {
+        "CODE": "A1261/24",
+        "GEOMETRY": "PATH|M=N3904E10827|L=N3903E10923|L=N3849E10923|L=N3850E10826|Z",
+        "TIME": "22 MAY 13:50 2024 UNTIL 22 MAY 14:47 2024",
+        "PLATID": "72480917",
+        "RAWMESSAGE": "A1261/24 NOTAMN\nQ) ZXXX/QRDCA/IV/BO/W/000/999/3856N10854E023\nA) ZLHW ZBPE B) 2405221350 C) 2405221447 \nE) A TEMPORARY DANGER AREA ESTABLISHED BOUNDED BY:\nN3904E10827-N3903E10923-N3849E10923-N3850E10826,\nBACK TO START. \nVERTICAL LIMITS:SFC-UNL.\nF) SFC G) UNL",
+        "ALTITUDE": "0 ~ INF 米",
+        "SOURCE": "NOTAM",
+        "FIR": "",
+        "source_file": "2024-05.json",
+        "source_index": 12,
+        "classify_key": "c696799587",
+        "Overlapping_Area": 0.0,
+        "Center_Distance": 146.8,
+        "RelatedItems": [
+            {
+                "CODE": "A1262/24",
+                "GEOMETRY": "PATH|M=N3751E08715|L=N3817E09014|L=N3754E09019|L=N3727E08721|Z",
+                "TIME": "22 MAY 13:52 2024 UNTIL 22 MAY 14:53 2024",
+                "PLATID": "72480919",
+                "RAWMESSAGE": "A1262/24 NOTAMN\nQ) ZXXX/QRDCA/IV/BO/W/000/999/3752N08847E073\nA) ZLHW ZWUQ B) 2405221352 C) 2405221453 \nE) A TEMPORARY DANGER AREA ESTABLISHED BOUNDED BY:\nN3751E08715-N3817E09014-N3754E09019-N3727E08721,\nBACK TO START. \nVERTICAL LIMITS:SFC-UNL.\nF) SFC G) UNL",
+                "ALTITUDE": "0 ~ INF 米",
+                "SOURCE": "NOTAM",
+                "FIR": "",
+                "source_file": "2024-05.json",
+                "source_index": 13,
+                "GroupKey": "c696799587",
                 "IsSameGroup": true,
                 "parent_index": 3
             }
@@ -677,6 +677,53 @@
         "Overlapping_Area": 0.0,
         "Center_Distance": 148.0,
         "RelatedItems": []
+    },
+    {
+        "CODE": "A0218/26",
+        "GEOMETRY": "PATH|M=N392000E1081500|L=N391200E1090000|L=N385700E1085600|L=N390600E1081100|Z",
+        "TIME": "23 JAN 07:28 2026 UNTIL 23 JAN 07:57 2026",
+        "PLATID": "79574270",
+        "RAWMESSAGE": "A0218/26 NOTAMN\nQ) ZXXX/QRDCA/IV/BO/W/000/999/3908N10835E020\nA) ZBPE ZLHW B) 2601230728 C) 2601230757 \nE) A TEMPORARY DANGER AREA ESTABLISHED BOUNDED BY:\nN392000E1081500-N391200E1090000-N385700E1085600-N390600E1081100,\nBACK TO START.VERTICAL LIMITS:SFC-UNL.\nAIRCRAFT ARE FORBIDDEN TO FLY INTO THE AREA.\nF) SFC G) UNL",
+        "ALTITUDE": "0 ~ INF 米",
+        "SOURCE": "NOTAM",
+        "FIR": "",
+        "source_file": "2026-01.json",
+        "source_index": 21,
+        "classify_key": "c176088633",
+        "Overlapping_Area": 0.0,
+        "Center_Distance": 148.1,
+        "RelatedItems": [
+            {
+                "CODE": "A0219/26",
+                "GEOMETRY": "PATH|M=N401900E1021500|L=N400500E1035300|L=N394600E1034800|L=N400000E1021000|Z",
+                "TIME": "23 JAN 07:29 2026 UNTIL 23 JAN 07:59 2026",
+                "PLATID": "79574280",
+                "RAWMESSAGE": "A0219/26 NOTAMN\nQ) ZLHW/QRDCA/IV/BO/W/000/999/4002N10301E040\nA) ZLHW B) 2601230729 C) 2601230759 \nE) A TEMPORARY DANGER AREA ESTABLISHED BOUNDED BY:\nN401900E1021500-N400500E1035300-N394600E1034800-N400000E1021000,\nBACK TO START.VERTICAL LIMITS:SFC-UNL.\nAIRCRAFT ARE FORBIDDEN TO FLY INTO THE AREA.\nF) SFC G) UNL",
+                "ALTITUDE": "0 ~ INF 米",
+                "SOURCE": "NOTAM",
+                "FIR": "",
+                "source_file": "2026-01.json",
+                "source_index": 22,
+                "GroupKey": "c176088633",
+                "IsSameGroup": true,
+                "parent_index": 3
+            },
+            {
+                "CODE": "A0220/26",
+                "GEOMETRY": "PATH|M=N405400E0964800|L=N404400E0982700|L=N402500E0982400|L=N403500E0964500|Z",
+                "TIME": "23 JAN 07:30 2026 UNTIL 23 JAN 08:01 2026",
+                "PLATID": "79574307",
+                "RAWMESSAGE": "A0220/26 NOTAMN\nQ) ZLHW/QRDCA/IV/BO/W/000/999/4039N09736E039\nA) ZLHW B) 2601230730 C) 2601230801 \nE) A TEMPORARY DANGER AREA ESTABLISHED BOUNDED BY:\nN405400E0964800-N404400E0982700-N402500E0982400-N403500E0964500,\nBACK TO START.VERTICAL LIMITS:SFC-UNL.\nAIRCRAFT ARE FORBIDDEN TO FLY INTO THE AREA.\nF) SFC G) UNL",
+                "ALTITUDE": "0 ~ INF 米",
+                "SOURCE": "NOTAM",
+                "FIR": "",
+                "source_file": "2026-01.json",
+                "source_index": 23,
+                "GroupKey": "c176088633",
+                "IsSameGroup": true,
+                "parent_index": 3
+            }
+        ]
     },
     {
         "CODE": "A5722/26",
@@ -797,53 +844,6 @@
                 "source_file": "2026-11.json",
                 "source_index": 15,
                 "GroupKey": "c40038055",
-                "IsSameGroup": true,
-                "parent_index": 3
-            }
-        ]
-    },
-    {
-        "CODE": "A0218/26",
-        "GEOMETRY": "PATH|M=N392000E1081500|L=N391200E1090000|L=N385700E1085600|L=N390600E1081100|Z",
-        "TIME": "23 JAN 07:28 2026 UNTIL 23 JAN 07:57 2026",
-        "PLATID": "79574270",
-        "RAWMESSAGE": "A0218/26 NOTAMN\nQ) ZXXX/QRDCA/IV/BO/W/000/999/3908N10835E020\nA) ZBPE ZLHW B) 2601230728 C) 2601230757 \nE) A TEMPORARY DANGER AREA ESTABLISHED BOUNDED BY:\nN392000E1081500-N391200E1090000-N385700E1085600-N390600E1081100,\nBACK TO START.VERTICAL LIMITS:SFC-UNL.\nAIRCRAFT ARE FORBIDDEN TO FLY INTO THE AREA.\nF) SFC G) UNL",
-        "ALTITUDE": "0 ~ INF 米",
-        "SOURCE": "NOTAM",
-        "FIR": "",
-        "source_file": "2026-01.json",
-        "source_index": 21,
-        "classify_key": "c176088633",
-        "Overlapping_Area": 0.0,
-        "Center_Distance": 148.1,
-        "RelatedItems": [
-            {
-                "CODE": "A0219/26",
-                "GEOMETRY": "PATH|M=N401900E1021500|L=N400500E1035300|L=N394600E1034800|L=N400000E1021000|Z",
-                "TIME": "23 JAN 07:29 2026 UNTIL 23 JAN 07:59 2026",
-                "PLATID": "79574280",
-                "RAWMESSAGE": "A0219/26 NOTAMN\nQ) ZLHW/QRDCA/IV/BO/W/000/999/4002N10301E040\nA) ZLHW B) 2601230729 C) 2601230759 \nE) A TEMPORARY DANGER AREA ESTABLISHED BOUNDED BY:\nN401900E1021500-N400500E1035300-N394600E1034800-N400000E1021000,\nBACK TO START.VERTICAL LIMITS:SFC-UNL.\nAIRCRAFT ARE FORBIDDEN TO FLY INTO THE AREA.\nF) SFC G) UNL",
-                "ALTITUDE": "0 ~ INF 米",
-                "SOURCE": "NOTAM",
-                "FIR": "",
-                "source_file": "2026-01.json",
-                "source_index": 22,
-                "GroupKey": "c176088633",
-                "IsSameGroup": true,
-                "parent_index": 3
-            },
-            {
-                "CODE": "A0220/26",
-                "GEOMETRY": "PATH|M=N405400E0964800|L=N404400E0982700|L=N402500E0982400|L=N403500E0964500|Z",
-                "TIME": "23 JAN 07:30 2026 UNTIL 23 JAN 08:01 2026",
-                "PLATID": "79574307",
-                "RAWMESSAGE": "A0220/26 NOTAMN\nQ) ZLHW/QRDCA/IV/BO/W/000/999/4039N09736E039\nA) ZLHW B) 2601230730 C) 2601230801 \nE) A TEMPORARY DANGER AREA ESTABLISHED BOUNDED BY:\nN405400E0964800-N404400E0982700-N402500E0982400-N403500E0964500,\nBACK TO START.VERTICAL LIMITS:SFC-UNL.\nAIRCRAFT ARE FORBIDDEN TO FLY INTO THE AREA.\nF) SFC G) UNL",
-                "ALTITUDE": "0 ~ INF 米",
-                "SOURCE": "NOTAM",
-                "FIR": "",
-                "source_file": "2026-01.json",
-                "source_index": 23,
-                "GroupKey": "c176088633",
                 "IsSameGroup": true,
                 "parent_index": 3
             }
@@ -1202,7 +1202,7 @@
                 "SOURCE": "NOTAM",
                 "FIR": "",
                 "source_file": "2026-12.json",
-                "source_index": 25,
+                "source_index": 26,
                 "GroupKey": "c398776912",
                 "IsSameGroup": true,
                 "parent_index": 3
@@ -1825,22 +1825,6 @@
         "RelatedItems": []
     },
     {
-        "CODE": "A0876/25",
-        "GEOMETRY": "PATH|M=N393300E1083400|L=N392300E1092900|L=N391000E1092500|L=N392000E1083000|Z",
-        "TIME": "10 APR 05:54 2025 UNTIL 10 APR 06:35 2025",
-        "PLATID": "76290115",
-        "RAWMESSAGE": "A0876/25 NOTAMN\nQ) ZXXX/QRDCA/IV/BO/W/000/999/3921N10859E023\nA) ZBPE ZLHW B) 2504100554 C) 2504100635 \nE) A TEMPORARY DANGER AREA ESTABLISHED BOUNDED BY:\nN393300E1083400-N392300E1092900-N391000E1092500-N392000E1083000,\nBACK TO START. \nVERTICAL LIMITS:SFC-UNL,ALL ACFT ARE PROHIBITED TO FLY INTO THE \nAREA.\nF) SFC G) UNL",
-        "ALTITUDE": "0 ~ INF 米",
-        "SOURCE": "NOTAM",
-        "FIR": "",
-        "source_file": "2025-04.json",
-        "source_index": 8,
-        "classify_key": "c246794211",
-        "Overlapping_Area": 0.0,
-        "Center_Distance": 186.7,
-        "RelatedItems": []
-    },
-    {
         "CODE": "A0117/23",
         "GEOMETRY": "PATH|M=N3933E10834|L=N3923E10929|L=N3910E10925|L=N3920E10830|Z",
         "TIME": "15 JAN 14:20 2023 UNTIL 16 JAN 15:07 2023",
@@ -1852,6 +1836,22 @@
         "source_file": "2023-01.json",
         "source_index": 6,
         "classify_key": "c330688025",
+        "Overlapping_Area": 0.0,
+        "Center_Distance": 186.7,
+        "RelatedItems": []
+    },
+    {
+        "CODE": "A0876/25",
+        "GEOMETRY": "PATH|M=N393300E1083400|L=N392300E1092900|L=N391000E1092500|L=N392000E1083000|Z",
+        "TIME": "10 APR 05:54 2025 UNTIL 10 APR 06:35 2025",
+        "PLATID": "76290115",
+        "RAWMESSAGE": "A0876/25 NOTAMN\nQ) ZXXX/QRDCA/IV/BO/W/000/999/3921N10859E023\nA) ZBPE ZLHW B) 2504100554 C) 2504100635 \nE) A TEMPORARY DANGER AREA ESTABLISHED BOUNDED BY:\nN393300E1083400-N392300E1092900-N391000E1092500-N392000E1083000,\nBACK TO START. \nVERTICAL LIMITS:SFC-UNL,ALL ACFT ARE PROHIBITED TO FLY INTO THE \nAREA.\nF) SFC G) UNL",
+        "ALTITUDE": "0 ~ INF 米",
+        "SOURCE": "NOTAM",
+        "FIR": "",
+        "source_file": "2025-04.json",
+        "source_index": 8,
+        "classify_key": "c246794211",
         "Overlapping_Area": 0.0,
         "Center_Distance": 186.7,
         "RelatedItems": []
