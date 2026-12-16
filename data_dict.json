@@ -767,7 +767,9 @@
     "HASH_NOTAM": "12a2f9e691b131a51d00b62ef8dfc6f1d77367ca4470dc6c9809c84154a72a92",
     "HASH_FOCUSED": "d81df4e8da40369f5ae9de3d26b04c5b23cea87eba1c8c6fc4971610f4a6742c",
     "FETCH_VALID": true,
-    "FAILED_SOURCES": [],
+    "FAILED_SOURCES": [
+        "msi"
+    ],
     "SOURCE_SNAPSHOTS": {
         "daip": {
             "CODE": [
