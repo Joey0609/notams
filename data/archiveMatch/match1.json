@@ -538,6 +538,38 @@
         "RelatedItems": []
     },
     {
+        "CODE": "A6579/26",
+        "GEOMETRY": "PATH|M=N391237E0885057|L=N391437E0883945|L=N390414E0883558|L=N390213E0884712|Z",
+        "TIME": "19 DEC 05:30 2026 UNTIL 19 DEC 10:23 2026",
+        "PLATID": "ZWUQ_I_ZBBBYNYX_A6579_26",
+        "RAWMESSAGE": "A6579/26 NOTAMN\r\nQ)ZWUQ/QRDCA/IV/BO/W/000/999/3908N08843E007\r\nA)ZWUQ B)2612190530 C)2612191023 \r\nD)0530-0646,0856-1023\r\nE) A TEMPORARY DANGER AREA ESTABLISHED BOUNDED BY: \r\nN391237E0885057-N391437E0883945-N390414E0883558-N390213E0884712 \r\n,BACK TO START.VERTICAL LIMITS:SFC-UNL.\r\nAIRCRAFT ARE FORBIDDEN TO FLY INTO THE AREA.\r\nF)SFC G)UNL\n\nCREATED: 17 DEC 2026 10:27\nSOURCE: ZBBBYNYX",
+        "ALTITUDE": "0 ~ INF 米",
+        "SOURCE": "NOTAM",
+        "FIR": "",
+        "source_file": "2026-12.json",
+        "source_index": 23,
+        "classify_key": "c671276127",
+        "Overlapping_Area": 9.9,
+        "Center_Distance": -1.0,
+        "RelatedItems": [
+            {
+                "CODE": "A6578/26",
+                "GEOMETRY": "PATH|M=N385814E0901323|L=N390448E0893640|L=N385416E0893336|L=N384743E0901014|Z",
+                "TIME": "19 DEC 05:30 2026 UNTIL 19 DEC 10:23 2026",
+                "PLATID": "ZWUQ_I_ZBBBYNYX_A6578_26",
+                "RAWMESSAGE": "A6578/26 NOTAMN\r\nQ)ZWUQ/QRDCA/IV/BO/W/000/999/3856N08953E016\r\nA)ZWUQ B)2612190530 C)2612191023 \r\nD)0530-0646,0856-1023\r\nE) A TEMPORARY DANGER AREA ESTABLISHED BOUNDED BY: \r\nN385814E0901323-N390448E0893640-N385416E0893336-N384743E0901014 \r\nBAC\r\nK TO START.VERTICAL LIMITS:SFC-UNL.\r\nAIRCRAFT ARE FORBIDDEN TO FLY INTO THE AREA.\r\nF)SFC G)UNL\n\nCREATED: 17 DEC 2026 10:26\nSOURCE: ZBBBYNYX",
+                "ALTITUDE": "0 ~ INF 米",
+                "SOURCE": "NOTAM",
+                "FIR": "",
+                "source_file": "2026-12.json",
+                "source_index": 22,
+                "GroupKey": "c671276127",
+                "IsSameGroup": true,
+                "parent_index": 1
+            }
+        ]
+    },
+    {
         "CODE": "A0762/26",
         "GEOMETRY": "PATH|M=N390052E0882740|L=N385122E0872303|L=N380945E0872828|L=N384420E0883150|Z",
         "TIME": "24 MAR 02:25 2026 UNTIL 24 MAR 05:53 2026",
@@ -616,6 +648,38 @@
         "Overlapping_Area": 0.0,
         "Center_Distance": 98.6,
         "RelatedItems": []
+    },
+    {
+        "CODE": "A6578/26",
+        "GEOMETRY": "PATH|M=N385814E0901323|L=N390448E0893640|L=N385416E0893336|L=N384743E0901014|Z",
+        "TIME": "19 DEC 05:30 2026 UNTIL 19 DEC 10:23 2026",
+        "PLATID": "ZWUQ_I_ZBBBYNYX_A6578_26",
+        "RAWMESSAGE": "A6578/26 NOTAMN\r\nQ)ZWUQ/QRDCA/IV/BO/W/000/999/3856N08953E016\r\nA)ZWUQ B)2612190530 C)2612191023 \r\nD)0530-0646,0856-1023\r\nE) A TEMPORARY DANGER AREA ESTABLISHED BOUNDED BY: \r\nN385814E0901323-N390448E0893640-N385416E0893336-N384743E0901014 \r\nBAC\r\nK TO START.VERTICAL LIMITS:SFC-UNL.\r\nAIRCRAFT ARE FORBIDDEN TO FLY INTO THE AREA.\r\nF)SFC G)UNL\n\nCREATED: 17 DEC 2026 10:26\nSOURCE: ZBBBYNYX",
+        "ALTITUDE": "0 ~ INF 米",
+        "SOURCE": "NOTAM",
+        "FIR": "",
+        "source_file": "2026-12.json",
+        "source_index": 22,
+        "classify_key": "c671276127",
+        "Overlapping_Area": 0.0,
+        "Center_Distance": 99.3,
+        "RelatedItems": [
+            {
+                "CODE": "A6579/26",
+                "GEOMETRY": "PATH|M=N391237E0885057|L=N391437E0883945|L=N390414E0883558|L=N390213E0884712|Z",
+                "TIME": "19 DEC 05:30 2026 UNTIL 19 DEC 10:23 2026",
+                "PLATID": "ZWUQ_I_ZBBBYNYX_A6579_26",
+                "RAWMESSAGE": "A6579/26 NOTAMN\r\nQ)ZWUQ/QRDCA/IV/BO/W/000/999/3908N08843E007\r\nA)ZWUQ B)2612190530 C)2612191023 \r\nD)0530-0646,0856-1023\r\nE) A TEMPORARY DANGER AREA ESTABLISHED BOUNDED BY: \r\nN391237E0885057-N391437E0883945-N390414E0883558-N390213E0884712 \r\n,BACK TO START.VERTICAL LIMITS:SFC-UNL.\r\nAIRCRAFT ARE FORBIDDEN TO FLY INTO THE AREA.\r\nF)SFC G)UNL\n\nCREATED: 17 DEC 2026 10:27\nSOURCE: ZBBBYNYX",
+                "ALTITUDE": "0 ~ INF 米",
+                "SOURCE": "NOTAM",
+                "FIR": "",
+                "source_file": "2026-12.json",
+                "source_index": 23,
+                "GroupKey": "c671276127",
+                "IsSameGroup": true,
+                "parent_index": 1
+            }
+        ]
     },
     {
         "CODE": "A4781/25",
