@@ -536,38 +536,6 @@
         ]
     },
     {
-        "CODE": "A4574/25",
-        "GEOMETRY": "PATH|M=N375200E0872500|L=N381700E0901400|L=N375400E0901900|L=N372900E0873100|Z",
-        "TIME": "06 DEC 03:12 2025 UNTIL 06 DEC 03:48 2025",
-        "PLATID": "78888675",
-        "RAWMESSAGE": "A4574/25 NOTAMN\nQ) ZXXX/QRDCA/IV/BO/W/000/999/3753N08852E069\nA) ZLHW ZWUQ B) 2512060312 C) 2512060348 \nE) A TEMPORARY DANGER AREA ESTABLISHED BOUNDED BY:\nN375200E0872500-N381700E0901400-N375400E0901900-N372900E0873100\nBACK TO START.VERTICAL LIMITS:SFC-UNL.\nAIRCRAFT ARE FORBIDDEN TO FLY INTO THE AREA. \nF) SFC G) UNL",
-        "ALTITUDE": "0 ~ INF 米",
-        "SOURCE": "NOTAM",
-        "FIR": "",
-        "source_file": "2025-12.json",
-        "source_index": 21,
-        "classify_key": "c695600245",
-        "Overlapping_Area": 0.0,
-        "Center_Distance": 147.1,
-        "RelatedItems": [
-            {
-                "CODE": "A4571/25",
-                "GEOMETRY": "PATH|M=N390400E1082700|L=N390300E1092300|L=N384900E1092300|L=N385000E1082600|Z",
-                "TIME": "06 DEC 03:10 2025 UNTIL 06 DEC 03:43 2025",
-                "PLATID": "78888623",
-                "RAWMESSAGE": "A4571/25 NOTAMN\nQ) ZXXX/QRDCA/IV/BO/W/000/999/3857N10854E023\nA) ZBPE ZLHW B) 2512060310 C) 2512060343 \nE) A TEMPORARY DANGER AREA ESTABLISHED BOUNDED BY:\nN390400E1082700-N390300E1092300-N384900E1092300-N385000E1082600,\nBACK TO START.VERTICAL LIMITS:SFC-UNL.\nAIRCRAFT ARE FORBIDDEN TO FLY INTO THE AREA. \nF) SFC G) UNL",
-                "ALTITUDE": "0 ~ INF 米",
-                "SOURCE": "NOTAM",
-                "FIR": "",
-                "source_file": "2025-12.json",
-                "source_index": 18,
-                "GroupKey": "c695600245",
-                "IsSameGroup": true,
-                "parent_index": 7
-            }
-        ]
-    },
-    {
         "CODE": "A0063/26",
         "GEOMETRY": "PATH|M=N375200E0872500|L=N381700E0901400|L=N375400E0901900|L=N372900E0873100|Z",
         "TIME": "11 JAN 07:25 2026 UNTIL 11 JAN 09:47 2026",
@@ -594,6 +562,38 @@
                 "source_file": "2026-01.json",
                 "source_index": 6,
                 "GroupKey": "c276117019",
+                "IsSameGroup": true,
+                "parent_index": 7
+            }
+        ]
+    },
+    {
+        "CODE": "A4574/25",
+        "GEOMETRY": "PATH|M=N375200E0872500|L=N381700E0901400|L=N375400E0901900|L=N372900E0873100|Z",
+        "TIME": "06 DEC 03:12 2025 UNTIL 06 DEC 03:48 2025",
+        "PLATID": "78888675",
+        "RAWMESSAGE": "A4574/25 NOTAMN\nQ) ZXXX/QRDCA/IV/BO/W/000/999/3753N08852E069\nA) ZLHW ZWUQ B) 2512060312 C) 2512060348 \nE) A TEMPORARY DANGER AREA ESTABLISHED BOUNDED BY:\nN375200E0872500-N381700E0901400-N375400E0901900-N372900E0873100\nBACK TO START.VERTICAL LIMITS:SFC-UNL.\nAIRCRAFT ARE FORBIDDEN TO FLY INTO THE AREA. \nF) SFC G) UNL",
+        "ALTITUDE": "0 ~ INF 米",
+        "SOURCE": "NOTAM",
+        "FIR": "",
+        "source_file": "2025-12.json",
+        "source_index": 21,
+        "classify_key": "c695600245",
+        "Overlapping_Area": 0.0,
+        "Center_Distance": 147.1,
+        "RelatedItems": [
+            {
+                "CODE": "A4571/25",
+                "GEOMETRY": "PATH|M=N390400E1082700|L=N390300E1092300|L=N384900E1092300|L=N385000E1082600|Z",
+                "TIME": "06 DEC 03:10 2025 UNTIL 06 DEC 03:43 2025",
+                "PLATID": "78888623",
+                "RAWMESSAGE": "A4571/25 NOTAMN\nQ) ZXXX/QRDCA/IV/BO/W/000/999/3857N10854E023\nA) ZBPE ZLHW B) 2512060310 C) 2512060343 \nE) A TEMPORARY DANGER AREA ESTABLISHED BOUNDED BY:\nN390400E1082700-N390300E1092300-N384900E1092300-N385000E1082600,\nBACK TO START.VERTICAL LIMITS:SFC-UNL.\nAIRCRAFT ARE FORBIDDEN TO FLY INTO THE AREA. \nF) SFC G) UNL",
+                "ALTITUDE": "0 ~ INF 米",
+                "SOURCE": "NOTAM",
+                "FIR": "",
+                "source_file": "2025-12.json",
+                "source_index": 18,
+                "GroupKey": "c695600245",
                 "IsSameGroup": true,
                 "parent_index": 7
             }
