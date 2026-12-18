@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Sea Launch Platform">
+  <g fill="#0f172a">
+    <!-- Sea launch vessel: bridge on left, launch deck on right, tapered hull -->
+    <path d="M8 41 H19 V47 H58 L54 55 H10 L5 47 H8 Z"/>
+    <rect x="10" y="37" width="6.5" height="4" rx="0.8"/>
+    <!-- Subtle wave line -->
+    <path d="M4 58.5 Q14 56 24 58.5 T44 58.5 T60 58.5" fill="none" stroke="#0f172a" stroke-width="2.4" stroke-linecap="round"/>
+    <!-- Rocket: blunt-tip Von Karman fairing + core stage + nozzle -->
+    <path d="M38.5 6.4 Q40 5.2 41.5 6.4 C43.5 9.5 45 14.5 45 20.5 V24.5 L43 27 V45 L44 47 H36 L37 45 V27 L35 24.5 V20.5 C35 14.5 36.5 9.5 38.5 6.4 Z"/>
+    <!-- Left booster (rounded nose) -->
+    <path d="M30.5 35.5 C30.5 31.8 31.6 29.8 32.85 29.8 C34.1 29.8 35.2 31.8 35.2 35.5 V45 L35.6 47 H29.8 L30.5 45 Z"/>
+    <!-- Right booster (rounded nose) -->
+    <path d="M44.8 35.5 C44.8 31.8 45.9 29.8 47.15 29.8 C48.4 29.8 49.5 31.8 49.5 35.5 V45 L50.2 47 H44.4 L44.8 45 Z"/>
+  </g>
+</svg>

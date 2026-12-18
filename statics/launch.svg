@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Launch Site">
+  <g fill="#0f172a">
+    <!-- Base pad -->
+    <rect x="6" y="55" width="52" height="4.5" rx="1.5"/>
+    <rect x="27" y="51.5" width="28" height="3.5" rx="1"/>
+    <!-- Launch tower with truss cutouts -->
+    <path fill-rule="evenodd" d="M11 7 H21 V55 H11 Z M13.5 12 H18.5 V17 H13.5 Z M13.5 21 H18.5 V26 H13.5 Z M13.5 30 H18.5 V35 H13.5 Z M13.5 39 H18.5 V44 H13.5 Z"/>
+    <!-- Umbilical arms -->
+    <rect x="21" y="16" width="13.5" height="2.6" rx="0.8"/>
+    <rect x="21" y="25.5" width="14.5" height="2.6" rx="0.8"/>
+    <!-- Rocket: blunt-tip Von Karman fairing + core stage + nozzle -->
+    <path d="M39.5 6.4 Q41 5.2 42.5 6.4 C44.5 9.5 46 14.5 46 20.5 V24.5 L44 27 V49 L45.2 51.5 H36.8 L38 49 V27 L36 24.5 V20.5 C36 14.5 37.5 9.5 39.5 6.4 Z"/>
+    <!-- Left booster (rounded nose) -->
+    <path d="M31.5 35.5 C31.5 31.8 32.6 29.8 33.85 29.8 C35.1 29.8 36.2 31.8 36.2 35.5 V49 L36.6 51.5 H30.8 L31.5 49 Z"/>
+    <!-- Right booster (rounded nose) -->
+    <path d="M45.8 35.5 C45.8 31.8 46.9 29.8 48.15 29.8 C49.4 29.8 50.5 31.8 50.5 35.5 V49 L51.2 51.5 H45.4 L45.8 49 Z"/>
+  </g>
+</svg>

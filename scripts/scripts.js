@@ -837,7 +837,7 @@ function siteInit() {
             name: '酒泉卫星发射中心',
             lat: 40.96806,
             lng: 100.27806,
-            icon: 'statics/launch.png',
+            icon: 'statics/launch.svg',
             content: "<b><large>甘肃酒泉</large></b><br>" +
                 "<b><a href='https://baike.baidu.com/item/酒泉卫星发射中心' target='_blank' style='text-decoration: none; font-weight: bold;'>酒泉卫星发射中心</a>（Jiuquan Satellite Launch Center，JSLC，又称东风航天城）</b>，是中国创建最早、规模最大的综合型导弹、卫星发射中心，也是中国目前唯一的载人航天发射场。"
         },
@@ -845,7 +845,7 @@ function siteInit() {
             name: '西昌卫星发射中心',
             lat: 28.24556,
             lng: 102.02667,
-            icon: 'statics/launch.png',
+            icon: 'statics/launch.svg',
             content: "<b><large>四川西昌</large></b><br>" +
                 "<b><a href='https://baike.baidu.com/item/西昌卫星发射中心' target='_blank' style='text-decoration: none; font-weight: bold;'>西昌卫星发射中心</a>（Xichang Satellite Launch Center，XSLC）</b>始建于1970年，于1982年交付使用，自1984年1月发射中国第一颗通信卫星以来，到如今已进行国内外卫星发射超过百次。"
         },
@@ -853,7 +853,7 @@ function siteInit() {
             name: '太原卫星发射中心',
             lat: 38.84861,
             lng: 111.60778,
-            icon: 'statics/launch.png',
+            icon: 'statics/launch.svg',
             content: "<b><large>山西太原</large></b><br>" +
                 "<b><a href='https://baike.baidu.com/item/太原卫星发射中心' target='_blank' style='text-decoration: none; font-weight: bold;'>太原卫星发射中心</a>（Taiyuan Satellite Launch Center, TSLC）</b>，位于山西省忻州市岢岚县北18公里处，是中国试验卫星、应用卫星和运载火箭发射试验基地之一。"
         },
@@ -861,7 +861,7 @@ function siteInit() {
             name: '文昌航天发射场',
             lat: 19.614379-0.004,
             lng: 110.950996+0.004,
-            icon: 'statics/launch.png',
+            icon: 'statics/launch.svg',
             content: "<b><large>海南文昌</large></b><br>" +
                 "<b><a href='https://baike.baidu.com/item/文昌航天发射场' target='_blank' style='text-decoration: none; font-weight: bold;'>文昌航天发射场</a>" +
                 "（Wenchang Spacecraft Launch Site, WSLS）</b>位于中国海南省文昌市，是中国首座滨海航天发射场，也是世界现有的少数低纬度航天发射场之一。"
@@ -870,7 +870,7 @@ function siteInit() {
             name: '海南商业航天发射场',
             lat: 19.596983-0.004,
             lng: 110.930836+0.004,
-            icon: 'statics/launch.png',
+            icon: 'statics/launch.svg',
             content: "<b><large>海南文昌</large></b><br>" +
                 "<b><a href='https://baike.baidu.com/item/海南商业航天发射场' target='_blank' style='text-decoration: none; font-weight: bold;'>海南商业航天发射场</a>（Hainan Commercial Spacecraft Launch Site）</b>，是我国首个开工建设的商业航天发射场，由海南国际商业航天发射有限公司投建，致力于打造国际一流、市场化运营的航天发射场，进一步提升我国民商运载火箭发射能力。"
         },
@@ -878,7 +878,7 @@ function siteInit() {
             name: '海阳东方航天港',
             lat: 36.688761,
             lng: 121.259377,
-            icon: 'statics/launch1.png',
+            icon: 'statics/launch1.svg',
             content: "<b><large>山东海阳</large></b><br>" +
                 "<b><a href='https://baike.baidu.com/item/中国东方航天港' target='_blank' style='text-decoration: none; font-weight: bold;'>海阳东方航天港</a>（Haiyang Oriental Spaceport）</b>是中国唯一一个运载火箭海上发射母港。"
         }
@@ -906,7 +906,7 @@ function siteInit() {
             //38.445084, 103.480743
             lat: 38.445084,
             lng: 103.480743,
-            icon: 'statics/land1.png',
+            icon: 'statics/land1.svg',
             content: "<b><large>甘肃民勤</large></b><br>" +
                 "<b>蓝箭航天火箭回收着陆场</b>，位于甘肃武威市民勤县境内，是蓝箭航天用于其可回收运载火箭朱雀三号的着陆场。"
         },
@@ -915,7 +915,7 @@ function siteInit() {
             //39°02'38.4"N 101°55'22.8"E
             lat: 39.043999,
             lng: 101.922999,
-            icon: 'statics/land2.png',
+            icon: 'statics/land2.svg',
             content: "<b><large>甘肃民勤</large></b><br>" +
                 "<b>CZ-12A火箭回收着陆场</b>，位于甘肃武威市民勤县境内，是用于CZ-12A等运载火箭一级回收的着陆场。"
         },
@@ -958,8 +958,10 @@ function siteInit() {
 
 // 绘制发射场标记
 function drawLaunchsite(lat, lng, title, content, iconUrl, isForeign) {
-    var markerGroup = createWrappedMarkerGroup(lat, lng, createLaunchSiteIcon('site'), content);
+    var resolvedIconUrl = iconUrl || 'statics/launch.svg';
+    var markerGroup = createWrappedMarkerGroup(lat, lng, createLaunchSiteIcon('site', resolvedIconUrl), content);
     markerGroup._launchSiteLatLng = [lat, lng];
+    markerGroup._launchIconUrl = resolvedIconUrl;
     markerGroup._isForeignLaunchSite = !!isForeign;
     markerGroup.addTo(map);
     launchSiteMarkers.push(markerGroup);
@@ -967,12 +969,11 @@ function drawLaunchsite(lat, lng, title, content, iconUrl, isForeign) {
 }
 
 // 发射场与工位使用独立的简洁 SVG 图标；工位图标预留给有可靠坐标的数据。
-function createLaunchSiteIcon(kind) {
+function createLaunchSiteIcon(kind, iconUrl) {
     if (kind === 'point') {
         return L.divIcon({ className: 'launch-map-icon launch-map-point launch-marker-enter', html: '<span></span>', iconSize: [12, 12], iconAnchor: [6, 6] });
     }
-    // 发射场与工位统一使用项目原有图标。
-    return L.icon({ iconUrl: 'statics/launch.png', iconSize: [22, 22], iconAnchor: [11, 11], popupAnchor: [0, -40], className: 'launch-marker-enter' });
+    return L.icon({ iconUrl: iconUrl || 'statics/launch.svg', iconSize: [22, 22], iconAnchor: [11, 11], popupAnchor: [0, -40], className: 'launch-marker-enter' });
 }
 
 function createLandingZonePointIcon() {
@@ -990,7 +991,7 @@ function updateLaunchSiteZoomDisplay() {
     var visualKind = zoom < 4 ? 'point' : 'site';
     allLaunchSiteGroups.forEach(function(group) {
         if (group && typeof group.eachLayer === 'function' && group._launchVisualKind !== visualKind) {
-            var icon = createLaunchSiteIcon(visualKind);
+            var icon = createLaunchSiteIcon(visualKind, group._launchIconUrl);
             group.eachLayer(function(marker) { marker.setIcon(icon); });
             group._launchVisualKind = visualKind;
         }
@@ -1039,8 +1040,9 @@ function initializeLaunchPadMarkers() {
         var popup = '<b>' + (pad.name || '未命名工位') + '</b>' +
             (pad.siteName ? '<br>所属发射场：' + pad.siteName : '') +
             (pad.content ? '<br>' + pad.content : '');
-        // 工位暂时与发射场统一使用 statics/launch.png，避免使用未定义的专属图标。
-        var group = createWrappedMarkerGroup(pad.lat, pad.lng, createLaunchSiteIcon('site'), popup);
+        // 工位暂时与发射场统一使用 statics/launch.svg，避免使用未定义的专属图标。
+        var group = createWrappedMarkerGroup(pad.lat, pad.lng, createLaunchSiteIcon('site', 'statics/launch.svg'), popup);
+        group._launchIconUrl = 'statics/launch.svg';
         group._isForeignLaunchPad = true;
         if (map.getZoom() >= 13) group.addTo(map);
         return group;
@@ -1065,7 +1067,7 @@ function drawLandingZone(lat, lng, title, content, iconUrl, showOnlyAtZoom13){
 }
 
 function drawForeignLaunchSites() {
-    const foreignSiteIcon = 'statics/launch.png';
+    const foreignSiteIcon = 'statics/launch.svg';
     const foreignSites = [
         {
             name: '卡纳维拉尔角太空军基地',
@@ -1264,18 +1266,21 @@ function initHainanSites(sites) {
         "<b><a href='https://baike.baidu.com/item/海南商业航天发射场' target='_blank' style='text-decoration: none; font-weight: bold;'>海南商业航天发射场</a>（Hainan Commercial Spacecraft Launch Site）</b>，" +
         "是我国首个开工建设的商业航天发射场，由海南国际商业航天发射有限公司投建，致力于打造国际一流、市场化运营的航天发射场，进一步提升我国民商运载火箭发射能力。";
     
-    hainanMergedMarker = createWrappedMarkerGroup(centerLat, centerLng, createLaunchSiteIcon('site'), mergedContent);
+    hainanMergedMarker = createWrappedMarkerGroup(centerLat, centerLng, createLaunchSiteIcon('site', 'statics/launch.svg'), mergedContent);
     hainanMergedMarker._launchSiteLatLng = [centerLat, centerLng];
+    hainanMergedMarker._launchIconUrl = 'statics/launch.svg';
     hainanMergedMarker._isHainanMerged = true;
     allLaunchSiteGroups.push(hainanMergedMarker);
     
     // 创建分离的标记（高缩放级别显示）
-    const wenchangMarker = createWrappedMarkerGroup(wenchang.lat, wenchang.lng, createLaunchSiteIcon('site'), wenchang.content);
+    const wenchangMarker = createWrappedMarkerGroup(wenchang.lat, wenchang.lng, createLaunchSiteIcon('site', wenchang.icon), wenchang.content);
     wenchangMarker._launchSiteLatLng = [wenchang.lat, wenchang.lng];
+    wenchangMarker._launchIconUrl = wenchang.icon;
     wenchangMarker._isHainanSeparate = true;
     allLaunchSiteGroups.push(wenchangMarker);
-    const commercialMarker = createWrappedMarkerGroup(commercial.lat, commercial.lng, createLaunchSiteIcon('site'), commercial.content);
+    const commercialMarker = createWrappedMarkerGroup(commercial.lat, commercial.lng, createLaunchSiteIcon('site', commercial.icon), commercial.content);
     commercialMarker._launchSiteLatLng = [commercial.lat, commercial.lng];
+    commercialMarker._launchIconUrl = commercial.icon;
     commercialMarker._isHainanSeparate = true;
     allLaunchSiteGroups.push(commercialMarker);
     

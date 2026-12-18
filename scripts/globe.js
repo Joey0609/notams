@@ -215,7 +215,7 @@
             if (seen[key]) return; // Leaflet 的世界环绕副本在球面上只显示一次。
             seen[key] = true;
             var iconOptions = item.options && item.options.icon && item.options.icon.options;
-            var imageUrl = options.iconUrl || (iconOptions && iconOptions.iconUrl);
+            var imageUrl = (iconOptions && iconOptions.iconUrl) || options.iconUrl;
             var iconSize = options.iconSize || (iconOptions && iconOptions.iconSize);
             var markerOptions = {
                 id: prefix + '-' + (++count),
@@ -293,14 +293,14 @@
             ignoreVisibility: true,
             pointMode: tier === 1,
             pointColor: '#1687e8',
-            iconUrl: 'statics/launch.png',
+            iconUrl: 'statics/launch.svg',
             iconSize: [22, 22]
         });
 
         // 四级仅展开海外工位；其它层级不显示工位。
         if (tier >= 4) {
             var foreignPads = (window.launchPadMarkers || []).filter(function (group) { return group._isForeignLaunchPad; });
-            addMarkers(foreignPads, 'launch-pad', { ignoreVisibility: true, iconUrl: 'statics/launch.png', iconSize: [22, 22] });
+            addMarkers(foreignPads, 'launch-pad', { ignoreVisibility: true, iconUrl: 'statics/launch.svg', iconSize: [22, 22] });
         }
 
         var landingGroups = (window.landingZoneMarkers || []).filter(function (group) {
