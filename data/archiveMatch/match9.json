@@ -696,6 +696,38 @@
         ]
     },
     {
+        "CODE": "B3618/26",
+        "GEOMETRY": "PATH|M=N130200E1153700|L=N132100E1160400|L=N122800E1164300|L=N121000E1161600|Z",
+        "TIME": "04 AUG 11:00 2026 UNTIL 10 AUG 14:00 2026",
+        "PLATID": "81830254",
+        "RAWMESSAGE": "B3618/26 NOTAMN\r\nQ) RPHI/QWMLW/IV/BO /W /000/999/1245N11610E038\r\nA) RPHI B) 2608041100 C) 2608101400\r\nD) 1100-1400\r\nE) SPECIAL OPS (AEROSPACE FLT ACT) WILL BE CONDUCTED BY CHINA.\r\nEST FALL AREA OF UNBURNED DEBRIS WI:\r\n130200N 1153700E -\r\n132100N 1160400E -\r\n122800N 1164300E -\r\n121000N 1161600E -\r\n130200N 1153700E \r\n(200NM WEST OF BUSUANGA AP).\r\nF) SFC G) UNL",
+        "ALTITUDE": "0 ~ INF 米",
+        "SOURCE": "NOTAM",
+        "FIR": "",
+        "source_file": "2026-08.json",
+        "source_index": 19,
+        "classify_key": "c817858553",
+        "Overlapping_Area": 47.9,
+        "Center_Distance": -1.0,
+        "RelatedItems": [
+            {
+                "CODE": "B3619/26",
+                "GEOMETRY": "PATH|M=N083500E1184800|L=N085400E1191500|L=N084300E1192900|L=N075000E1200600|L=N072600E1193000|L=N081900E1185300|Z",
+                "TIME": "04 AUG 11:00 2026 UNTIL 10 AUG 14:00 2026",
+                "PLATID": "81830311",
+                "RAWMESSAGE": "B3619/26 NOTAMN\r\nQ) RPHI/QWMLW/IV/BO /W /000/999/0811N11926E046\r\nA) RPHI B) 2608041100 C) 2608101400\r\nD) 1100-1400\r\nE) SPECIAL OPS (AEROSPACE FLT ACT) WILL BE CONDUCTED BY CHINA.\r\nEST FALL AREA OF UNBURNED DEBRIS WI:\r\n083500N 1184800E -\r\n085400N 1191500E -\r\n084300N 1192900E -\r\n075000N 1200600E -\r\n072600N 1193000E -\r\n081900N 1185300E -\r\n083500N 1184800E \r\n(65NM SOUTH OF PUERTO PRINCESA AP).\r\nF) SFC G) UNL",
+                "ALTITUDE": "0 ~ INF 米",
+                "SOURCE": "NOTAM",
+                "FIR": "",
+                "source_file": "2026-08.json",
+                "source_index": 20,
+                "GroupKey": "c817858553",
+                "IsSameGroup": true,
+                "parent_index": 9
+            }
+        ]
+    },
+    {
         "CODE": "B3426/26",
         "GEOMETRY": "PATH|M=N130200E1153700|L=N132100E1160400|L=N122800E1164300|L=N121000E1161600|Z",
         "TIME": "24 JUL 11:00 2026 UNTIL 30 JUL 14:00 2026",
@@ -737,38 +769,6 @@
                 "source_file": "2026-07.json",
                 "source_index": 53,
                 "GroupKey": "c661474039",
-                "IsSameGroup": true,
-                "parent_index": 9
-            }
-        ]
-    },
-    {
-        "CODE": "B3618/26",
-        "GEOMETRY": "PATH|M=N130200E1153700|L=N132100E1160400|L=N122800E1164300|L=N121000E1161600|Z",
-        "TIME": "04 AUG 11:00 2026 UNTIL 10 AUG 14:00 2026",
-        "PLATID": "81830254",
-        "RAWMESSAGE": "B3618/26 NOTAMN\r\nQ) RPHI/QWMLW/IV/BO /W /000/999/1245N11610E038\r\nA) RPHI B) 2608041100 C) 2608101400\r\nD) 1100-1400\r\nE) SPECIAL OPS (AEROSPACE FLT ACT) WILL BE CONDUCTED BY CHINA.\r\nEST FALL AREA OF UNBURNED DEBRIS WI:\r\n130200N 1153700E -\r\n132100N 1160400E -\r\n122800N 1164300E -\r\n121000N 1161600E -\r\n130200N 1153700E \r\n(200NM WEST OF BUSUANGA AP).\r\nF) SFC G) UNL",
-        "ALTITUDE": "0 ~ INF 米",
-        "SOURCE": "NOTAM",
-        "FIR": "",
-        "source_file": "2026-08.json",
-        "source_index": 19,
-        "classify_key": "c817858553",
-        "Overlapping_Area": 47.9,
-        "Center_Distance": -1.0,
-        "RelatedItems": [
-            {
-                "CODE": "B3619/26",
-                "GEOMETRY": "PATH|M=N083500E1184800|L=N085400E1191500|L=N084300E1192900|L=N075000E1200600|L=N072600E1193000|L=N081900E1185300|Z",
-                "TIME": "04 AUG 11:00 2026 UNTIL 10 AUG 14:00 2026",
-                "PLATID": "81830311",
-                "RAWMESSAGE": "B3619/26 NOTAMN\r\nQ) RPHI/QWMLW/IV/BO /W /000/999/0811N11926E046\r\nA) RPHI B) 2608041100 C) 2608101400\r\nD) 1100-1400\r\nE) SPECIAL OPS (AEROSPACE FLT ACT) WILL BE CONDUCTED BY CHINA.\r\nEST FALL AREA OF UNBURNED DEBRIS WI:\r\n083500N 1184800E -\r\n085400N 1191500E -\r\n084300N 1192900E -\r\n075000N 1200600E -\r\n072600N 1193000E -\r\n081900N 1185300E -\r\n083500N 1184800E \r\n(65NM SOUTH OF PUERTO PRINCESA AP).\r\nF) SFC G) UNL",
-                "ALTITUDE": "0 ~ INF 米",
-                "SOURCE": "NOTAM",
-                "FIR": "",
-                "source_file": "2026-08.json",
-                "source_index": 20,
-                "GroupKey": "c817858553",
                 "IsSameGroup": true,
                 "parent_index": 9
             }
@@ -1578,22 +1578,6 @@
         "RelatedItems": []
     },
     {
-        "CODE": "B0330/26",
-        "GEOMETRY": "PATH|M=N112300E1161200|L=N114900E1164700|L=N110600E1172000|L=N104000E1164500|Z",
-        "TIME": "07 FEB 08:00 2026 UNTIL 14 FEB 12:00 2026",
-        "PLATID": "79561796",
-        "RAWMESSAGE": "B0330/26 NOTAMN\nQ) RPHI/QWMLW/IV/BO /W /000/999/1115N11646E036\nA) RPHI B) 2602070800 C) 2602141200\nD) 0800-1200\nE) SPECIAL OPS (AEROSPACE FLT ACT) WILL BE CONDUCTED BY CHINA.\nEST FALL AREA OF UNBURNED DEBRIS WI:\n112300N 1161200E -\n114900N 1164700E -\n110600N 1172000E -\n104000N 1164500E -\n112300N 1161200E\n(116NM NORTHWEST OF PUERTO PRINCESA AP).\nF) SFC G) UNL",
-        "ALTITUDE": "0 ~ INF 米",
-        "SOURCE": "NOTAM",
-        "FIR": "",
-        "source_file": "2026-02.json",
-        "source_index": 20,
-        "classify_key": "c937978741",
-        "Overlapping_Area": 0.0,
-        "Center_Distance": 161.9,
-        "RelatedItems": []
-    },
-    {
         "CODE": "B3736/22",
         "GEOMETRY": "PATH|M=N114900E1164700|L=N110600E1172000|L=N104000E1164500|L=N112300E1161200|Z",
         "TIME": "30 DEC 04:00 2022 UNTIL 02 JAN 10:00 2023",
@@ -1605,6 +1589,22 @@
         "source_file": "2022-12.json",
         "source_index": 18,
         "classify_key": "c870019557",
+        "Overlapping_Area": 0.0,
+        "Center_Distance": 161.9,
+        "RelatedItems": []
+    },
+    {
+        "CODE": "B0330/26",
+        "GEOMETRY": "PATH|M=N112300E1161200|L=N114900E1164700|L=N110600E1172000|L=N104000E1164500|Z",
+        "TIME": "07 FEB 08:00 2026 UNTIL 14 FEB 12:00 2026",
+        "PLATID": "79561796",
+        "RAWMESSAGE": "B0330/26 NOTAMN\nQ) RPHI/QWMLW/IV/BO /W /000/999/1115N11646E036\nA) RPHI B) 2602070800 C) 2602141200\nD) 0800-1200\nE) SPECIAL OPS (AEROSPACE FLT ACT) WILL BE CONDUCTED BY CHINA.\nEST FALL AREA OF UNBURNED DEBRIS WI:\n112300N 1161200E -\n114900N 1164700E -\n110600N 1172000E -\n104000N 1164500E -\n112300N 1161200E\n(116NM NORTHWEST OF PUERTO PRINCESA AP).\nF) SFC G) UNL",
+        "ALTITUDE": "0 ~ INF 米",
+        "SOURCE": "NOTAM",
+        "FIR": "",
+        "source_file": "2026-02.json",
+        "source_index": 20,
+        "classify_key": "c937978741",
         "Overlapping_Area": 0.0,
         "Center_Distance": 161.9,
         "RelatedItems": []
@@ -2218,53 +2218,6 @@
         ]
     },
     {
-        "CODE": "B0131/24",
-        "GEOMETRY": "PATH|M=N141300E1164800|L=N144300E1171400|L=N141700E1174400|L=N134800E1171700|Z",
-        "TIME": "17 JAN 14:19 2024 UNTIL 17 JAN 14:39 2024",
-        "PLATID": "70928398",
-        "RAWMESSAGE": "B0131/24 NOTAMN\nQ) RPHI/QRALW/IV/NBO/W /000/999/1416N11716E029\nA) RPHI B) 2401171419 C) 2401171439\nE) SPECIAL OPS (AEROSPACE FLT ACT) WILL TAKE PLACE WI:\n141300N 1164800E -\n144300N 1171400E -\n141700N 1174400E -\n134800N 1171700E -\n141300N 1164800E\nF) SFC G) UNL",
-        "ALTITUDE": "0 ~ INF 米",
-        "SOURCE": "NOTAM",
-        "FIR": "",
-        "source_file": "2024-01.json",
-        "source_index": 18,
-        "classify_key": "c937849790",
-        "Overlapping_Area": 0.0,
-        "Center_Distance": 183.6,
-        "RelatedItems": [
-            {
-                "CODE": "B0130/24",
-                "GEOMETRY": "PATH|M=N151100E1154700|L=N153500E1160900|L=N144000E1171300|L=N141600E1165000|Z",
-                "TIME": "17 JAN 14:18 2024 UNTIL 17 JAN 14:39 2024",
-                "PLATID": "70928311",
-                "RAWMESSAGE": "B0130/24 NOTAMN\nQ) RPHI/QRALW/IV/NBO/W /000/999/1456N11630E046\nA) RPHI B) 2401171418 C) 2401171439\nE) SPECIAL OPS (AEROSPACE FLT ACT) WILL TAKE PLACE WI:\n151100N 1154700E -\n153500N 1160900E -\n144000N 1171300E -\n141600N 1165000E -\n151100N 1154700E\nF) SFC G) UNL",
-                "ALTITUDE": "0 ~ INF 米",
-                "SOURCE": "NOTAM",
-                "FIR": "",
-                "source_file": "2024-01.json",
-                "source_index": 17,
-                "GroupKey": "c937849790",
-                "IsSameGroup": true,
-                "parent_index": 9
-            },
-            {
-                "CODE": "B0132/24",
-                "GEOMETRY": "PATH|M=N134400E1171700|L=N141700E1174800|L=N134800E1182100|L=N131500E1175100|Z",
-                "TIME": "17 JAN 14:20 2024 UNTIL 17 JAN 14:43 2024",
-                "PLATID": "70928498",
-                "RAWMESSAGE": "B0132/24 NOTAMN\nQ) RPHI/QRALW/IV/NBO/W /000/999/1346N11749E032\nA) RPHI B) 2401171420 C) 2401171443\nE) SPECIAL OPS (AEROSPACE FLT ACT) WILL TAKE PLACE WI:\n134400N 1171700E -\n141700N 1174800E -\n134800N 1182100E -\n131500N 1175100E -\n134400N 1171700E\nF) SFC G) UNL",
-                "ALTITUDE": "0 ~ INF 米",
-                "SOURCE": "NOTAM",
-                "FIR": "",
-                "source_file": "2024-01.json",
-                "source_index": 19,
-                "GroupKey": "c937849790",
-                "IsSameGroup": true,
-                "parent_index": 9
-            }
-        ]
-    },
-    {
         "CODE": "B4974/24",
         "GEOMETRY": "PATH|M=N1443E11714|L=N1417E11744|L=N1348E11717|L=N1413E11648|Z",
         "TIME": "15 NOV 13:00 2024 UNTIL 17 NOV 16:00 2024",
@@ -2306,6 +2259,53 @@
                 "source_file": "2024-11.json",
                 "source_index": 23,
                 "GroupKey": "c447404191",
+                "IsSameGroup": true,
+                "parent_index": 9
+            }
+        ]
+    },
+    {
+        "CODE": "B0131/24",
+        "GEOMETRY": "PATH|M=N141300E1164800|L=N144300E1171400|L=N141700E1174400|L=N134800E1171700|Z",
+        "TIME": "17 JAN 14:19 2024 UNTIL 17 JAN 14:39 2024",
+        "PLATID": "70928398",
+        "RAWMESSAGE": "B0131/24 NOTAMN\nQ) RPHI/QRALW/IV/NBO/W /000/999/1416N11716E029\nA) RPHI B) 2401171419 C) 2401171439\nE) SPECIAL OPS (AEROSPACE FLT ACT) WILL TAKE PLACE WI:\n141300N 1164800E -\n144300N 1171400E -\n141700N 1174400E -\n134800N 1171700E -\n141300N 1164800E\nF) SFC G) UNL",
+        "ALTITUDE": "0 ~ INF 米",
+        "SOURCE": "NOTAM",
+        "FIR": "",
+        "source_file": "2024-01.json",
+        "source_index": 18,
+        "classify_key": "c937849790",
+        "Overlapping_Area": 0.0,
+        "Center_Distance": 183.6,
+        "RelatedItems": [
+            {
+                "CODE": "B0130/24",
+                "GEOMETRY": "PATH|M=N151100E1154700|L=N153500E1160900|L=N144000E1171300|L=N141600E1165000|Z",
+                "TIME": "17 JAN 14:18 2024 UNTIL 17 JAN 14:39 2024",
+                "PLATID": "70928311",
+                "RAWMESSAGE": "B0130/24 NOTAMN\nQ) RPHI/QRALW/IV/NBO/W /000/999/1456N11630E046\nA) RPHI B) 2401171418 C) 2401171439\nE) SPECIAL OPS (AEROSPACE FLT ACT) WILL TAKE PLACE WI:\n151100N 1154700E -\n153500N 1160900E -\n144000N 1171300E -\n141600N 1165000E -\n151100N 1154700E\nF) SFC G) UNL",
+                "ALTITUDE": "0 ~ INF 米",
+                "SOURCE": "NOTAM",
+                "FIR": "",
+                "source_file": "2024-01.json",
+                "source_index": 17,
+                "GroupKey": "c937849790",
+                "IsSameGroup": true,
+                "parent_index": 9
+            },
+            {
+                "CODE": "B0132/24",
+                "GEOMETRY": "PATH|M=N134400E1171700|L=N141700E1174800|L=N134800E1182100|L=N131500E1175100|Z",
+                "TIME": "17 JAN 14:20 2024 UNTIL 17 JAN 14:43 2024",
+                "PLATID": "70928498",
+                "RAWMESSAGE": "B0132/24 NOTAMN\nQ) RPHI/QRALW/IV/NBO/W /000/999/1346N11749E032\nA) RPHI B) 2401171420 C) 2401171443\nE) SPECIAL OPS (AEROSPACE FLT ACT) WILL TAKE PLACE WI:\n134400N 1171700E -\n141700N 1174800E -\n134800N 1182100E -\n131500N 1175100E -\n134400N 1171700E\nF) SFC G) UNL",
+                "ALTITUDE": "0 ~ INF 米",
+                "SOURCE": "NOTAM",
+                "FIR": "",
+                "source_file": "2024-01.json",
+                "source_index": 19,
+                "GroupKey": "c937849790",
                 "IsSameGroup": true,
                 "parent_index": 9
             }
