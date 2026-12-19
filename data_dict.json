@@ -916,7 +916,9 @@
     "HASH_NOTAM": "c40b2da641ca5a7818e7aa112fd0445d3c204de12654d26e20bb0cf5936c088f",
     "HASH_FOCUSED": "1de5510ef3a1e215ff90eb14d700fd6fb6cf0d52e1035fd55a9ed69f515ae6da",
     "FETCH_VALID": true,
-    "FAILED_SOURCES": [],
+    "FAILED_SOURCES": [
+        "uscg"
+    ],
     "SOURCE_SNAPSHOTS": {
         "daip": {
             "CODE": [
